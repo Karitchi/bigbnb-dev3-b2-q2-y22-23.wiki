@@ -4,7 +4,7 @@
 
 Nom | Pseudo Github | US personnelle décrite | US personelle implémentée 
 --- | ------------- | ---------- | -------------- 
-Nicolas Biermez | Karitchi | [Lien US] (https://github.com/users/Karitchi/projects/4/views/1?pane=issue&itemId=21777099) | [Lien US] 
+Nicolas Biermez | Karitchi | [[Lien US](https://github.com/users/Karitchi/projects/4/views/1?pane=issue&itemId=21777099)] | [Lien US] 
 Simon Maes | MachiganMC | [Lien US] | [Lien US] 
 [nom étud 3] | [pseudo] | [Lien US] | [Lien US] 
 [nom étud 4] | [pseudo] | [Lien US] | [Lien US] 
