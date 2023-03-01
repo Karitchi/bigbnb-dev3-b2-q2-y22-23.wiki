@@ -12,12 +12,12 @@ Simon Maes | MachiganMC | [Lien US] | [Lien US]
 
 ## Description du projet
 
-[Résumé du projet : Besoin, client, cible.  Version courte, 2-3 lignes]
+Le but de ce projet est de développer un système de réservation d'hôtel qui permet aux utilisateurs de rechercher et réserver des hôtels en ligne. Le système doit être facile à utiliser, sécurisé et fournir des informations pertinentes sur les hôtels disponibles pour aider les utilisateurs à prendre des décisions éclairées.
 
 ## Technologies choisies
 
-* Backend : 
-* Frontend : 
+* Backend : django/mariadb
+* Frontend : vue/bootstrap
 * ... 
 
 ## Site du projet
@@ -27,8 +27,8 @@ Simon Maes | MachiganMC | [Lien US] | [Lien US]
 
 ## Liens vers les outils
 
-* [Gestionnaire de tâches](https://url_to_fill)
-* [Gestionnaire de temps](https://url_to_fill)
+* [Gestionnaire de tâches](https://github.com/users/Karitchi/projects/4)
+* [Gestionnaire de temps](clockify)
 * [Fichier de suivi](https://url_to_fill)
 * [Documentation de l'API](https://url_to_fill)
 * [Vidéo de présentation du projet final](https://url_to_fill)
