@@ -22,20 +22,20 @@ _[prises de notes importantes, à mettre sur le wiki, même si brouillonnes, sou
 
 # Description du Projet
 
-1. Contexte
+### 1. Contexte
 Le projet est un site Web de réservation d'hôtels qui fournit une plate-forme permettant aux clients de rechercher, de comparer et de réserver des hôtels en ligne. Le site Web vise à offrir une expérience transparente et conviviale aux clients tout en offrant aux propriétaires d'hôtels la possibilité de gérer leurs listes d'hôtels et de recevoir des réservations via le site.
 
-2. Description  du besoin 
+### 2. Description  du besoin 
 Le client a besoin d'un site Web pour son entreprise hôtelière qui permettra aux clients de rechercher, de comparer et de réserver facilement des chambres en ligne, tout en fournissant une plate-forme sécurisée pour effectuer des paiements et gérer les comptes d'utilisateurs. Le site Web devrait également permettre aux propriétaires d'hôtels d'ajouter leur hôtel au site Web et de gérer les informations et les photos de leur hôtel. L'objectif principal du projet est de fournir une plate-forme pratique et efficace permettant aux clients de trouver et de réserver des chambres d'hôtel, et aux propriétaires d'hôtels de gérer leurs listes.
 
-3. Solution imaginée avec le client 
+### 3. Solution imaginée avec le client 
 
 _[bien expliquer l'objectif du projet, mieux avec des maquettes dès que possible pour mieux visualiser l'objectif, que ce soit des photos de dessins, faites avec un outils, etc...]_
 
-4. Objectif / valeur ajoutée du projet pour le client 
+### 4. Objectif / valeur ajoutée du projet pour le client 
 L'objectif de ce projet est de développer une plate-forme en ligne conviviale et sécurisée pour la réservation d'hôtels qui permet aux utilisateurs de rechercher, de comparer et de réserver des hôtels, de gérer leurs comptes et de communiquer avec l'équipe d'assistance du site Web. La plate-forme offrira également aux propriétaires d'hôtels la possibilité d'ajouter leur hôtel au site Web, de gérer les informations de leur hôtel et de recevoir des notifications de réservations de clients. Le projet sera construit à l'aide des technologies Django, Vue et Bootstrap.
 
-5. Contraintes 
+### 5. Contraintes 
 1. Budget : Le budget alloué au projet pourrait limiter la portée et les fonctionnalités pouvant être incluses dans le site Web.
 2. Calendrier : Le délai d'achèvement du projet peut limiter la quantité de travail de développement qui peut être effectué et peut avoir un impact sur la qualité globale du site Web.
 3. Expertise technique : Le niveau d'expertise technique de l'équipe de développement peut limiter la complexité du site Web et de ses fonctionnalités.
@@ -46,11 +46,11 @@ L'objectif de ce projet est de développer une plate-forme en ligne conviviale e
 
 _[technologies, demandes du client, performances, budgétaires, langues, documentation, planning, etc...]_
 
-6. Alternatives existantes
+### 6. Alternatives existantes
  
 _[avec comparaisons d'autres applications similaires existantes + mise en valeur de ce projet-ci]_
 
-7. Objectifs long terme de ce projet 
+### 7. Objectifs long terme de ce projet 
 
 _[S'il y en a, quid du suivi, de la maintenance, du coût ?]_
 
