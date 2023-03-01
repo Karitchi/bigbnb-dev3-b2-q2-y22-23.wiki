@@ -55,11 +55,16 @@ Le support et la maintenance de ce site Web comprendraient la garantie que le si
 
 # Conception de l'UI
 
-1. Présentation des principes de conception UI/UX 
+### 1. Présentation des principes de conception UI/UX 
 
-[Explication de l'ergonomie de votre interface utilisateur, en référence aux principes vus au cours théorique]
+1. Simplicité : Nous allons concevoir une interface utilisateur simple et facile à utiliser, avec une navigation intuitive et une mise en page claire pour que l'utilisateur puisse facilement trouver les informations dont il a besoin.
+2. Consistance : Nous allons maintenir une cohérence visuelle et de style à travers toutes les pages du site, en utilisant une palette de couleurs cohérente, une typographie claire et en évitant les changements brusques de mise en page.
+3. Accessibilité : Nous allons nous assurer que l'interface utilisateur est accessible à tous les utilisateurs, y compris ceux qui ont des besoins spécifiques, en utilisant des contrôles clairement étiquetés, en évitant les éléments clignotants et en respectant les normes d'accessibilité web.
+4. Priorisation du contenu : Nous allons mettre en avant le contenu le plus important et le plus pertinent pour l'utilisateur, en utilisant une hiérarchie visuelle claire et en évitant les éléments superflus qui pourraient distraire l'utilisateur de son objectif.
+5. Feedback immédiat : Nous allons fournir des feedbacks visuels clairs et instantanés aux utilisateurs lorsqu'ils effectuent des actions sur le site, tels que la confirmation de la prise en compte d'une réservation.
+6. Adaptabilité : Nous allons concevoir l'interface utilisateur de manière à ce qu'elle soit adaptée à tous les appareils, y compris les téléphones portables et les tablettes, en utilisant des conceptions réactives et en évitant les éléments qui pourraient ralentir le chargement de la page sur les appareils mobiles.
 
-2. Design
+### 2. Design
  
 [Contraintes/choix du client, maquettes du site, polices/palettes choisies, ...] 
 
