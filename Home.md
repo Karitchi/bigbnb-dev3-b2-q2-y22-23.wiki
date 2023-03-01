@@ -5,7 +5,7 @@
 Nom | Pseudo Github | US personnelle décrite | US personelle implémentée 
 --- | ------------- | ---------- | -------------- 
 Nicolas Biermez | Karitchi | [[Lien US](https://github.com/users/Karitchi/projects/4/views/1?pane=issue&itemId=21777099)] | [Lien US] 
-Simon Maes | MachiganMC | [Lien US] | [Lien US] 
+Simon Maes | MachiganMC | [Lien US](https://github.com/users/Karitchi/projects/4?pane=issue&itemId=20659161) | [Lien US] 
 Maxime Renguet | mrenguet1348 | [Lien US] | [Lien US] 
 [nom étud 4] | [pseudo] | [Lien US] | [Lien US] 
 
