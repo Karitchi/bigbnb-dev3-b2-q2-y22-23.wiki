@@ -2,7 +2,7 @@
 
 1. Présentation du client 
 
-[notamment son domaine d'activité, son entreprise, etc... ]
+Le client est une connaissance dont les parents gèrent des hôtels, il à lui même travaillé dans la gestion de ces différents hôtels avec ses parents.
 
 # Contacts avec le client
 
