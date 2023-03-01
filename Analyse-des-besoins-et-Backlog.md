@@ -47,13 +47,11 @@ L'objectif de ce projet est de développer une plate-forme en ligne conviviale e
 _[technologies, demandes du client, performances, budgétaires, langues, documentation, planning, etc...]_
 
 ### 6. Alternatives existantes
- 
+ booking, airbnb
 _[avec comparaisons d'autres applications similaires existantes + mise en valeur de ce projet-ci]_
 
 ### 7. Objectifs long terme de ce projet 
-
-_[S'il y en a, quid du suivi, de la maintenance, du coût ?]_
-
+Le support et la maintenance de ce site Web comprendraient la garantie que le site Web fonctionne correctement et la fourniture d'un support technique aux propriétaires du site Web en cas de problèmes ou de problèmes. Cela comprend la correction de bogues ou d'erreurs, la mise à jour du site Web pour assurer la compatibilité avec les nouvelles technologies et l'assistance aux propriétaires qui ont besoin d'aide pour utiliser le site Web. Une maintenance régulière et des mises à jour de sécurité seraient également nécessaires pour garantir que le site Web reste sécurisé et protégé contre les menaces potentielles. Le support et la maintenance de ce site Web seraient cruciaux pour son succès et pour fournir une expérience utilisateur optimale à son public cible.
 
 # Conception de l'UI
 
@@ -65,5 +63,5 @@ _[S'il y en a, quid du suivi, de la maintenance, du coût ?]_
  
 [Contraintes/choix du client, maquettes du site, polices/palettes choisies, ...] 
 
-# [Backlog](https://github.com/EphecLLN/Dev-Web-2023/wiki/Backlog)
+# [Backlog](https://github.com/users/Karitchi/projects/4)
 
