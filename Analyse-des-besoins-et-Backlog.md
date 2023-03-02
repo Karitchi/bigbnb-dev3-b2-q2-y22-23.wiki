@@ -67,6 +67,12 @@ Le support et la maintenance de ce site Web comprendraient la garantie que le si
 ### 2. Design
  
 [Contraintes/choix du client, maquettes du site, polices/palettes choisies, ...] 
+### page d'acceuil:
+![image](https://user-images.githubusercontent.com/86003342/222501016-3f745947-259a-40d6-b34e-439f663f0f16.png)
+
+barre de recherche:
+![search_mockup](https://user-images.githubusercontent.com/86003342/222500781-7d0c3baa-781b-43a5-8bff-475d8d6afb73.png)
+
 
 # [Backlog](https://github.com/users/Karitchi/projects/4)
 
