@@ -1,7 +1,7 @@
 # Architecture 
 
 _[Schéma représentant l'architecture de l'application Web]_
-
+https://github.com/users/Karitchi/projects/4?pane=issue&itemId=21779445
 _[Explication textuelle du schéma]_
 
 _[ Toute information technique utile au projet.]_
@@ -50,3 +50,4 @@ Exemples de ce qu'il ne faut pas faire :
 
 [Schémas EA / Relationnel de la DB]
 [Texte expliquant les diagrammes et justifiant les choix de conception]
+![Backend_diagram drawio](https://user-images.githubusercontent.com/92528553/223557496-210545a4-8387-4e4b-b13e-64d491b16f74.png)
