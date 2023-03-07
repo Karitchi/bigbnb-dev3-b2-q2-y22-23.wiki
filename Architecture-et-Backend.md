@@ -41,9 +41,12 @@ De plus Django possède une grande flexibilité, une bonne évolutivité [7]
 
 # Base de données 
 
-[Technologie choisie]
+Maria DB
 
 1. Justification du choix 
+MariaDB(MySQL) is good at dead simple query, however PostgreSQL is good at more complicated query.
+MariaDB a de meilleur performance que PostgreSQL pour les requête simple, mais la tendance s'inverse pour les requêtes plus complexes. [8] [9]
+Maria DB étant une amélioration de MySQL, cette dernière a des performance moindres [10].
 
 2. Diagrammes
 
@@ -56,5 +59,8 @@ De plus Django possède une grande flexibilité, une bonne évolutivité [7]
 ### [3] N. Rastogi, Why you should use Node.js over Django, https://levelup.gitconnected.com/why-you-should-use-node-js-over-django-f6870dd8dac0?gi=29b5d2057150, consulté le 07/03/23
 ### [4] R. Sikder, Asynchronous Programming : Why, When and Why Not!, https://medium.com/@rajatsikder/asynchronous-programming-use-cases-86727de31992, consulté le 07/03/23
 ### [5] geeks for geeks, Which One is Most Demanding Back-End Web Framework between Laravel , Node.js and Django ?, https://www.geeksforgeeks.org/which-one-is-most-demanding-back-end-web-framework-between-laravel-node-js-and-django/, consulté le 07/03/23
-### [6] Baeldung, Difference Between MVC and MVP Patterns, https://www.baeldung.com/mvc-vs-mvp-pattern, consulté le 07/03/21
+### [6] Baeldung, Difference Between MVC and MVP Patterns, https://www.baeldung.com/mvc-vs-mvp-pattern, consulté le 07/03/23
 ### [7] Monocubed, Detailed Web Framework Comparison With Pros And Cons, https://www.monocubed.com/blog/web-development-framework-comparison/, consulté le 07/03/23
+### [8] Liam, PostgreSQL vs MariaDB(MySQL) 2015,  https://leliam.com/blogposts/postgresql-vs-mariadb-mysql-2015-@4WsWDM0SAS0w7wTYxKqDyu/, consulté le 07/03/23
+### [9] C. Mitchell, PostgreSQL vs MariaDB Performance comparison, https://www.sqlpipe.com/blog/postgresql-mariadb-performance, consulté le 07/03/23
+### [10] P. Friedenbach, Benchmark: MariaDB vs MySQL on Commodity Cloud Hardware, https://mariadb.com/resources/blog/benchmark-mariadb-vs-mysql-on-commodity-cloud-hardware/, consulté le 07/03/23
