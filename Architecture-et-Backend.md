@@ -1,7 +1,6 @@
 # Architecture 
 
-_[Schéma représentant l'architecture de l'application Web]_
-https://github.com/users/Karitchi/projects/4?pane=issue&itemId=21779445
+![diagram backend](https://github.com/users/Karitchi/projects/4?pane=issue&itemId=21779445)
 _[Explication textuelle du schéma]_
 
 _[ Toute information technique utile au projet.]_
