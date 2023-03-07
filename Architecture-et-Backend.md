@@ -19,7 +19,11 @@ c'est un framework rapide comparé aux framework PHP comme Laravel [1] et même 
 
 Niveau sécurité, Django est plus performant que ses concurants laravel et node JS [5].
 
-![Recap](https://user-images.githubusercontent.com/92528553/223571322-cf870726-13fa-4cdc-a108-60940b3c6cd7.png)
+Le modèle MVP permet de créer des modules ce qui rend les "views" réutilisable et facilite le développement [6], d'autre part le code d'un serveur backend Node Js peux très vite se complexifier (>asynchrone) et imbriqué des callback les uns dans les autres ce qui rend le code plus difficle à lire.
+
+De plus Django possède une grande flexibilité, une bonne évolutivité [7]
+
+![Recap](https://user-images.githubusercontent.com/92528553/223571322-cf870726-13fa-4cdc-a108-60940b3c6cd7.png) [7]
 
 
 2. Organisation du code
@@ -52,3 +56,5 @@ Niveau sécurité, Django est plus performant que ses concurants laravel et node
 ## [3] N. Rastogi, Why you should use Node.js over Django, https://levelup.gitconnected.com/why-you-should-use-node-js-over-django-f6870dd8dac0?gi=29b5d2057150, consulté le 07/03/23
 ## [4] R. Sikder, Asynchronous Programming : Why, When and Why Not!, https://medium.com/@rajatsikder/asynchronous-programming-use-cases-86727de31992, consulté le 07/03/23
 ## [5] geeks for geeks, Which One is Most Demanding Back-End Web Framework between Laravel , Node.js and Django ?, https://www.geeksforgeeks.org/which-one-is-most-demanding-back-end-web-framework-between-laravel-node-js-and-django/, consulté le 07/03/23
+## [6] Baeldung, Difference Between MVC and MVP Patterns, https://www.baeldung.com/mvc-vs-mvp-pattern, consulté le 07/03/21
+## [7] Monocubed, Detailed Web Framework Comparison With Pros And Cons, https://www.monocubed.com/blog/web-development-framework-comparison/, consulté le 07/03/23
