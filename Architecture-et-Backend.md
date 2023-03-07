@@ -1,30 +1,26 @@
 # Architecture 
 
 ![diagram backend](https://user-images.githubusercontent.com/92528553/223557496-210545a4-8387-4e4b-b13e-64d491b16f74.png)
-_[Explication textuelle du schéma]_
+Le frontend communique avec l'interface de l'API à l'aide de requêtes HTTP(GET, POST, DELETE, ADD, PUT). Celle-ci vont générer une demande à la base de donnée via le serveur Django. La base donnée va renvoyé les informations demandées sous forme de JSON. La page HTML sera générée cotée serveur où le JSON y sera intégré. Pour finir le browser du client affichera la page demandée.
 
-_[ Toute information technique utile au projet.]_
-
-[ Pour rappel :
-
-- Le wiki contient un schéma de l'architecture du projet, représentant les différents éléments qui interagissent.  Le schéma est clair et légendé. 
-- Le schéma d'architecture est accompagné d'un texte explicatif indiquant comment les éléments interagissent. 
-- Sur base du schéma, le texte explique comment les demandes des clients sont traitées, depuis l'action de l'utilisateur jusqu'à l'effet de cette action sur la page web, en passant par les différents éléments du backend.  
-]
 
 # Backend
 
-**[Technologie choisie]**
+Django
+Maria DB
 
 1. Justification du choix 
 
-[Cette justification (et toutes celles qui suivent) doit être argumentée avec indication des sources utilisées (par ex. lien vers la biblio spécifiant le n° de la ressource). Elle doit mentionner les technologies concurrentes et indiquer en quoi celle choisie se démarque des autres.  Le choix effectué ne doit pas être trivial.  
+[Cette justification (et toutes celles qui suivent) doit être argumentée avec indication des sources utilisées (par ex. lien vers la biblio spécifiant le n° de la ressource). Elle doit mentionner les technologies concurrentes et indiquer en quoi celle choisie se démarque des autres.  Le choix effectué ne doit pas être trivial. 
 
-Exemples de ce qu'il ne faut pas faire : 
-"Nous avons choisi Django" 
-- "parce que nous avons fait du Python en Q1 "
-- "parce que nous avions envie d'apprendre cette technologique "
-- "parce que c'est une technologie très utilisée sur Internet ]
+Notre choix s'est porté sur Django car:
+
+c'est un framework rapide comparé aux framework PHP comme Laravel [1] et même s'il est moins rapide que node JS avec son fonctionnement asynchrone, notre projet ne nécéssite pas forcement de fonctionner en asynchrone car peut de connexions simultanées et le taux de requête vers la base de donnée ne sera pas élevé [2][3][4].
+
+Niveau sécurité, Django est plus performant que ses concurants laravel et node JS [5].
+
+![Recap](https://user-images.githubusercontent.com/92528553/223571322-cf870726-13fa-4cdc-a108-60940b3c6cd7.png)
+
 
 2. Organisation du code
 
@@ -49,4 +45,10 @@ Exemples de ce qu'il ne faut pas faire :
 
 [Schémas EA / Relationnel de la DB]
 [Texte expliquant les diagrammes et justifiant les choix de conception]
-![Backend_diagram drawio](https://user-images.githubusercontent.com/92528553/223557496-210545a4-8387-4e4b-b13e-64d491b16f74.png)
+
+# Bibliographie
+## [1] Cabot, Django vs Laravel: A Comparison of Web Application Frameworks, https://www.cabotsolutions.com/django-vs-laravel-a-comparison-of-web-application-frameworks, consulté le 07/03/23
+## [2] Stackify, When to Use (and Not to Use) Asynchronous Programming: 20 Pros Reveal the Best Use Cases, https://stackify.com/when-to-use-asynchronous-programming/, consulté le 07/03/23
+## [3] N. Rastogi, Why you should use Node.js over Django, https://levelup.gitconnected.com/why-you-should-use-node-js-over-django-f6870dd8dac0?gi=29b5d2057150, consulté le 07/03/23
+## [4] R. Sikder, Asynchronous Programming : Why, When and Why Not!, https://medium.com/@rajatsikder/asynchronous-programming-use-cases-86727de31992, consulté le 07/03/23
+## [5] geeks for geeks, Which One is Most Demanding Back-End Web Framework between Laravel , Node.js and Django ?, https://www.geeksforgeeks.org/which-one-is-most-demanding-back-end-web-framework-between-laravel-node-js-and-django/, consulté le 07/03/23
