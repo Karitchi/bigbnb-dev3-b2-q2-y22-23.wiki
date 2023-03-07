@@ -1,6 +1,6 @@
 # Architecture 
 
-![diagram backend](https://github.com/users/Karitchi/projects/4?pane=issue&itemId=21779445)
+![diagram backend](https://user-images.githubusercontent.com/92528553/223557496-210545a4-8387-4e4b-b13e-64d491b16f74.png)
 _[Explication textuelle du schéma]_
 
 _[ Toute information technique utile au projet.]_
