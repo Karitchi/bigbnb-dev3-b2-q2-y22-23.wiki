@@ -51,10 +51,10 @@ De plus Django possède une grande flexibilité, une bonne évolutivité [7]
 [Texte expliquant les diagrammes et justifiant les choix de conception]
 
 # Bibliographie
-## [1] Cabot, Django vs Laravel: A Comparison of Web Application Frameworks, https://www.cabotsolutions.com/django-vs-laravel-a-comparison-of-web-application-frameworks, consulté le 07/03/23
-## [2] Stackify, When to Use (and Not to Use) Asynchronous Programming: 20 Pros Reveal the Best Use Cases, https://stackify.com/when-to-use-asynchronous-programming/, consulté le 07/03/23
-## [3] N. Rastogi, Why you should use Node.js over Django, https://levelup.gitconnected.com/why-you-should-use-node-js-over-django-f6870dd8dac0?gi=29b5d2057150, consulté le 07/03/23
-## [4] R. Sikder, Asynchronous Programming : Why, When and Why Not!, https://medium.com/@rajatsikder/asynchronous-programming-use-cases-86727de31992, consulté le 07/03/23
-## [5] geeks for geeks, Which One is Most Demanding Back-End Web Framework between Laravel , Node.js and Django ?, https://www.geeksforgeeks.org/which-one-is-most-demanding-back-end-web-framework-between-laravel-node-js-and-django/, consulté le 07/03/23
-## [6] Baeldung, Difference Between MVC and MVP Patterns, https://www.baeldung.com/mvc-vs-mvp-pattern, consulté le 07/03/21
-## [7] Monocubed, Detailed Web Framework Comparison With Pros And Cons, https://www.monocubed.com/blog/web-development-framework-comparison/, consulté le 07/03/23
+### [1] Cabot, Django vs Laravel: A Comparison of Web Application Frameworks, https://www.cabotsolutions.com/django-vs-laravel-a-comparison-of-web-application-frameworks, consulté le 07/03/23
+### [2] Stackify, When to Use (and Not to Use) Asynchronous Programming: 20 Pros Reveal the Best Use Cases, https://stackify.com/when-to-use-asynchronous-programming/, consulté le 07/03/23
+### [3] N. Rastogi, Why you should use Node.js over Django, https://levelup.gitconnected.com/why-you-should-use-node-js-over-django-f6870dd8dac0?gi=29b5d2057150, consulté le 07/03/23
+### [4] R. Sikder, Asynchronous Programming : Why, When and Why Not!, https://medium.com/@rajatsikder/asynchronous-programming-use-cases-86727de31992, consulté le 07/03/23
+### [5] geeks for geeks, Which One is Most Demanding Back-End Web Framework between Laravel , Node.js and Django ?, https://www.geeksforgeeks.org/which-one-is-most-demanding-back-end-web-framework-between-laravel-node-js-and-django/, consulté le 07/03/23
+### [6] Baeldung, Difference Between MVC and MVP Patterns, https://www.baeldung.com/mvc-vs-mvp-pattern, consulté le 07/03/21
+### [7] Monocubed, Detailed Web Framework Comparison With Pros And Cons, https://www.monocubed.com/blog/web-development-framework-comparison/, consulté le 07/03/23
