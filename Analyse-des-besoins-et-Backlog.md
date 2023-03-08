@@ -40,7 +40,7 @@ Le client a besoin d'un site Web pour son entreprise hôtelière qui permettra a
 
 ### 3. Solution imaginée avec le client 
 
-Je comprends, merci pour la précision. Dans ce cas, notre objectif est de développer une plateforme de réservation d'hôtels pour les entreprises qui ont besoin de réserver des chambres pour un grand nombre de personnes, ainsi que des salles de conférence et d'autres équipements pour des événements professionnels.
+Notre objectif est de développer une plateforme de réservation d'hôtels pour les entreprises qui ont besoin de réserver des chambres pour un grand nombre de personnes, ainsi que des salles de conférence et d'autres équipements pour des événements professionnels.
 
 Pour mieux visualiser l'objectif, nous travaillerons en étroite collaboration avec le client pour développer des maquettes du site web dès que possible. Ces maquettes comprendront des images et des dessins pour montrer la disposition et l'aspect général de la plateforme, ainsi que des captures d'écran pour illustrer les fonctionnalités clés.
 
