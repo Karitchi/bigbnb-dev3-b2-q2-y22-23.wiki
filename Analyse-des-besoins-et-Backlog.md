@@ -52,7 +52,8 @@ Nous développerons également une interface de réservation conviviale qui perm
 Dans l'ensemble, notre solution proposera une plateforme de réservation d'hôtels conviviale et efficace pour les entreprises, en offrant des fonctionnalités clés telles que la recherche d'hôtels, la réservation de chambres et d'équipements, ainsi que des options de paiement et de facturation.
 
 ### 4. Objectif / valeur ajoutée du projet pour le client 
-L'objectif de ce projet est de développer une plate-forme en ligne conviviale et sécurisée pour la réservation d'hôtels qui permet aux utilisateurs de rechercher, de comparer et de réserver des hôtels, de gérer leurs comptes et de communiquer avec l'équipe d'assistance du site Web. La plate-forme offrira également aux propriétaires d'hôtels la possibilité d'ajouter leur hôtel au site Web, de gérer les informations de leur hôtel et de recevoir des notifications de réservations de clients. Le projet sera construit à l'aide des technologies Django, Vue et Bootstrap.
+Dans ce cas, la valeur ajoutée du projet pour le client est la possibilité de gérer une plate-forme en ligne performante pour la réservation d'hôtels destinés aux entreprises. En créant un site web convivial, le client pourra proposer une solution pratique pour la réservation d'hôtels aux entreprises et ainsi générer des revenus sous forme de commissions à chaque réservation effectuée via le site. Le client bénéficiera également d'une visibilité accrue pour ses offres d'hébergement destinées aux entreprises, ce qui pourrait lui permettre de développer son propre business d'hôtellerie d'affaires en ligne. Enfin, le site web offrira une solution sécurisée et fiable pour la gestion des réservations d'hôtels, ce qui contribuera à renforcer la confiance des clients et à fidéliser la clientèle.
+
 
 ### 5. Contraintes 
 1. Budget : Le budget alloué au projet pourrait limiter la portée et les fonctionnalités pouvant être incluses dans le site Web.
