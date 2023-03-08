@@ -9,6 +9,7 @@ De plus, le client est familiarisé avec les systèmes de réservation et de pai
 # Contacts avec le client
 
 1. Organisation des interactions avec le client
+
 Réunions de lancement et de planification: Nous organiserons une réunion de lancement pour discuter des objectifs du projet, des attentes du client et de notre plan de travail. Nous établirons également un calendrier de réunions régulières pour discuter de l'avancement du projet et des éventuelles préoccupations.
 
 Échanges réguliers par courriel ou messagerie instantanée: Nous serons en contact toutes les deux semaines avec le client par courriel ou messagerie instantanée (normalement sur discord) pour répondre à ses questions et fournir des mises à jour sur l'avancement du projet.
