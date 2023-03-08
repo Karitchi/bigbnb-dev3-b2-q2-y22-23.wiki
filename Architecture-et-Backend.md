@@ -27,7 +27,7 @@ De plus Django possède une grande flexibilité, une bonne évolutivité
 
 
 2. Organisation du code
-`Big_BnB/
+ Big_BnB/
     manage.py
     Big_BnB/
         __init__.py
@@ -51,7 +51,7 @@ De plus Django possède une grande flexibilité, une bonne évolutivité
         img/
     templates/
     media/
-`
+
 
 3. Diagramme de classes UML
 
