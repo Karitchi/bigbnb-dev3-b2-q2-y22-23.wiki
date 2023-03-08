@@ -55,6 +55,7 @@ Maria DB étant une amélioration de MySQL, cette dernière a des performance mo
 4. Évolutivité : MariaDB peut gérer des bases de données de grande taille et est conçue pour être évolutive. Elle peut gérer des charges de travail importantes avec des performances élevées.
 5. Coût : MariaDB est une base de données open source et gratuite. Elle peut être téléchargée et utilisée gratuitement, ce qui peut réduire les coûts pour votre projet.
 
+
 2. Diagrammes
 
 [Schémas EA / Relationnel de la DB]
