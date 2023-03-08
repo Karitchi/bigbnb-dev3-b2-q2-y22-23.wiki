@@ -18,7 +18,6 @@ Le but de ce projet est de développer un système de réservation d'hôtel qui 
 
 * Backend : django/mariadb
 * Frontend : vue/bootstrap
-* ... 
 
 ## Site du projet
 
