@@ -56,7 +56,7 @@ Maria DB étant une amélioration de MySQL, cette dernière a des performance mo
 5. Coût : MariaDB est une base de données open source et gratuite. Elle peut être téléchargée et utilisée gratuitement, ce qui peut réduire les coûts pour votre projet.
 
 
-2. Diagrammes
+# Diagrammes
 
 [Schémas EA / Relationnel de la DB]
 [Texte expliquant les diagrammes et justifiant les choix de conception]
