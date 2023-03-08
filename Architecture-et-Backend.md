@@ -21,7 +21,7 @@ Niveau sécurité, Django est plus performant que ses concurants laravel et node
 
 Le modèle MVP permet de créer des modules ce qui rend les "views" réutilisable et facilite le développement [6], d'autre part le code d'un serveur backend Node Js peux très vite se complexifier (>asynchrone) et imbriqué des callback les uns dans les autres ce qui rend le code plus difficle à lire.
 
-De plus Django possède une grande flexibilité, une bonne évolutivité [7]
+De plus Django possède une grande flexibilité, une bonne évolutivité [6]
 
 ![Recap](https://user-images.githubusercontent.com/92528553/223571322-cf870726-13fa-4cdc-a108-60940b3c6cd7.png) [7]
 
