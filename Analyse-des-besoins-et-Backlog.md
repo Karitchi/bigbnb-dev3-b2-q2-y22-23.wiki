@@ -84,11 +84,19 @@ Le support et la maintenance de ce site Web comprendraient la garantie que le si
 ### 2. Design
  
 [Contraintes/choix du client, maquettes du site, polices/palettes choisies, ...] 
-### page d'acceuil:
+### page d'accueil:
 ![image](https://user-images.githubusercontent.com/86003342/222501016-3f745947-259a-40d6-b34e-439f663f0f16.png)
 
-barre de recherche:
+### barre de recherche de la page d'accueil:
 ![search_mockup](https://user-images.githubusercontent.com/86003342/222500781-7d0c3baa-781b-43a5-8bff-475d8d6afb73.png)
+
+
+### pages de gestion des hôtels et des réservations
+![image](https://user-images.githubusercontent.com/86003342/223748140-f52acd03-62c0-4adb-b2a4-879aa67f26fc.png)
+![image](https://user-images.githubusercontent.com/86003342/223748182-530fc13d-3a69-426e-b36c-5ac7c283321a.png)
+
+### page de réservation
+![image](https://user-images.githubusercontent.com/86003342/223748300-5cfd0e00-37ef-407b-a522-adc417b8bcc1.png)
 
 
 # [Backlog](https://github.com/users/Karitchi/projects/4)
