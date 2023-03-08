@@ -64,8 +64,15 @@ Dans ce cas, la valeur ajoutée du projet pour le client est la possibilité de 
 6. Évolutivité : le site Web doit pouvoir gérer un grand nombre d'utilisateurs et de réservations, mais cela peut constituer une contrainte si l'architecture du site Web n'est pas correctement conçue pour évoluer.
 
 ### 6. Alternatives existantes
- booking, airbnb
-_[avec comparaisons d'autres applications similaires existantes + mise en valeur de ce projet-ci]_
+ * Airbnb
+Inititalement Airbnb se démarquait de la concurence avec son business modèle particulier: fournir des logements de qualité par des particuliers pour des particuliers. Aujourd'hui Airbnb est devenu une grosse multinationnal bien loin de se objectif initial. Niveau réservation, le client fait une demande à l'hote qui peut accepter la demande ou pas. Parfois le délais d'attente peut être long. Les frais de gestion de la plateform est répercuté sur l'hote et le client pour chaque réservation.
+
+* Booking
+Le business model de booking est de fournir un logement au prix le plus bas possible. Les logements proposés sont autant des hotels que des appartement ou des logements privés. Booking offre la possibilité d'une réservation "instantanée". 100% des frais sont à la charge du fournisseur de logement à chaque réservation.
+
+* Notre projet
+Notre différence est de faciliter l'organisation de séjour/séminaire/team building à destination d'entreprise. Nous souhaitons également promouvoir les acteurs locaux en mettant en avant des activité situées aux alentours des logements et labelliser les logements favorisant les fournisserus locaux. Nous proposons une solution win/win car il est plus facile pour un hotel de faire une grosse réservation en une fois plutot que plusieurs petites réservations. Nous proposerons un abonnement Premium pour les hotel voulant se mettre en avant ou être mieux référencé sur le site. Une fois la réservation faite par le client l'hotel à un délais de 24h pour répondre à la demande, ce qui facilite le processus de réservation pour les entreprises.
+
 
 ### 7. Objectifs long terme de ce projet 
 Le support et la maintenance de ce site Web comprendraient la garantie que le site Web fonctionne correctement et la fourniture d'un support technique aux propriétaires du site Web en cas de problèmes ou de problèmes. Cela comprend la correction de bogues ou d'erreurs, la mise à jour du site Web pour assurer la compatibilité avec les nouvelles technologies et l'assistance aux propriétaires qui ont besoin d'aide pour utiliser le site Web. Une maintenance régulière et des mises à jour de sécurité seraient également nécessaires pour garantir que le site Web reste sécurisé et protégé contre les menaces potentielles. Le support et la maintenance de ce site Web seraient cruciaux pour son succès et pour fournir une expérience utilisateur optimale à son public cible.
