@@ -27,7 +27,7 @@ De plus Django possède une grande flexibilité, une bonne évolutivité
 
 
 ## 2. Organisation du code
-![Screenshot 2023-03-08 222437](https://user-images.githubusercontent.com/92528553/223853609-6d74e94d-c74e-4df1-a415-80a90f59e946.png)
+![Screenshot 2023-03-08 222437](https://user-images.githubusercontent.com/92528553/223853609-6d74e94d-c74e-4df1-a415-80a90f59e946.png) [11]
 
 
 
@@ -37,8 +37,8 @@ De plus Django possède une grande flexibilité, une bonne évolutivité
 [Explication textuelle du diagramme de classes]
 
 ## 4. Fonctionnement
+Le frontend communique avec l'interface de l'API à l'aide de requêtes HTTP(GET, POST, DELETE, ADD, PUT). Celle-ci vont générer une demande à la base de donnée via le serveur Django. La base donnée va renvoyé les informations demandées sous forme de JSON. La page HTML sera générée cotée serveur où le JSON y sera intégré. Pour finir le browser du client affichera la page demandée.
 
-[Explication du fonctionnement du backend.  Par exemple : Explication du "voyage" d'une requête entre la réception de la requête sur une route donnée et l'envoi d'une réponse]
 
 # Base de données 
 
@@ -76,3 +76,4 @@ Maria DB étant une amélioration de MySQL, cette dernière a des performance mo
 ### [8] Liam, PostgreSQL vs MariaDB(MySQL) 2015,  https://leliam.com/blogposts/postgresql-vs-mariadb-mysql-2015-@4WsWDM0SAS0w7wTYxKqDyu/, consulté le 07/03/23
 ### [9] C. Mitchell, PostgreSQL vs MariaDB Performance comparison, https://www.sqlpipe.com/blog/postgresql-mariadb-performance, consulté le 07/03/23
 ### [10] P. Friedenbach, Benchmark: MariaDB vs MySQL on Commodity Cloud Hardware, https://mariadb.com/resources/blog/benchmark-mariadb-vs-mysql-on-commodity-cloud-hardware/, consulté le 07/03/23
+### [11] Samyak, Django project structure best practice 2022, https://studygyaan.com/django/best-practice-to-structure-django-project-directories-and-files, consulté le 08/03/23
