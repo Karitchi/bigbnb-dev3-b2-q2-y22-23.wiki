@@ -48,7 +48,7 @@ MariaDB(MySQL) is good at dead simple query, however PostgreSQL is good at more 
 MariaDB a de meilleur performance que PostgreSQL pour les requête simple, mais la tendance s'inverse pour les requêtes plus complexes. [8] [9]
 Maria DB étant une amélioration de MySQL, cette dernière a des performance moindres [10].
 
-1.2 Justification bis
+1.2. Justification bis
 1. Fiabilité et stabilité : MariaDB est une base de données open source qui est largement utilisée dans de nombreuses entreprises et organisations, y compris Google, Wikipedia, WordPress, etc. Elle est connue pour être fiable, stable et performante.
 2. Facilité d'utilisation : MariaDB est facile à installer, à configurer et à utiliser. Elle est compatible avec de nombreuses plates-formes et langages de programmation.
 3. Sécurité : MariaDB offre un certain nombre de fonctionnalités de sécurité intégrées, telles que la prise en charge de SSL/TLS pour les communications chiffrées et l'authentification basée sur les certificats.
