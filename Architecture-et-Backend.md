@@ -27,8 +27,31 @@ De plus Django possède une grande flexibilité, une bonne évolutivité
 
 
 2. Organisation du code
-
-[Présentation La structure/hiérarchie des fichiers et dossiers du code source du backend]
+`Big_BnB/
+    manage.py
+    Big_BnB/
+        __init__.py
+        settings.py
+        urls.py
+        asgi.py
+        wsgi.py
+    apps/
+	app_big_bnb1/
+        	__init__.py
+        	admin.py
+        	apps.py
+        	models.py
+        	tests.py
+        	views.py
+        	migrations/
+            	__init__.py
+    static/
+        css/
+        js/
+        img/
+    templates/
+    media/
+`
 
 3. Diagramme de classes UML
 
