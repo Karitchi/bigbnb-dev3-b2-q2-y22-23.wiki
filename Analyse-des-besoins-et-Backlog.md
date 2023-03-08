@@ -2,11 +2,20 @@
 
 1. Présentation du client 
 
-Le client est une connaissance dont les parents gèrent des hôtels, il à lui même travaillé dans la gestion de ces différents hôtels avec ses parents.
+Le client est un étudiant ayant une expérience dans la gestion d'hôtels, acquise grâce à son travail auprès de ses parents qui sont propriétaires d'hôtels. Bien qu'il ne soit pas encore un professionnel de l'industrie hôtelière, il a une compréhension pratique des opérations hôtelières et de la gestion des clients.
+
+De plus, le client est familiarisé avec les systèmes de réservation et de paiement en ligne, ce qui pourrait être utile pour le développement d'un site web de réservation d'hôtels. En outre, étant donné que le client a travaillé avec ses parents dans la gestion d'hôtels, il peut avoir un réseau de contacts dans l'industrie hôtelière qui pourrait être utile pour établir des partenariats avec les hôtels et pour obtenir des commentaires et des suggestions de la part des professionnels de l'industrie.
 
 # Contacts avec le client
 
 1. Organisation des interactions avec le client
+Réunions de lancement et de planification: Nous organiserons une réunion de lancement pour discuter des objectifs du projet, des attentes du client et de notre plan de travail. Nous établirons également un calendrier de réunions régulières pour discuter de l'avancement du projet et des éventuelles préoccupations.
+
+Échanges réguliers par courriel ou messagerie instantanée: Nous serons en contact toutes les deux semaines avec le client par courriel ou messagerie instantanée (normalement sur discord) pour répondre à ses questions et fournir des mises à jour sur l'avancement du projet.
+
+Présentations de prototype: Nous fournirons des présentations de prototype régulières au client pour obtenir son feedback et ses commentaires. Cela nous aidera à nous assurer que nous sommes sur la bonne voie pour atteindre les objectifs du projet.
+
+Réunions de clôture: Nous organiserons une réunion de clôture pour présenter le produit final au client et discuter des éventuelles modifications ou ajustements à apporter. 
 
 2. Compte-rendu de tous les contacts avec le client
  
