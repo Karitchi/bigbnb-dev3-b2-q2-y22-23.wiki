@@ -40,7 +40,15 @@ Le client a besoin d'un site Web pour son entreprise hôtelière qui permettra a
 
 ### 3. Solution imaginée avec le client 
 
-_[bien expliquer l'objectif du projet, mieux avec des maquettes dès que possible pour mieux visualiser l'objectif, que ce soit des photos de dessins, faites avec un outils, etc...]_
+Je comprends, merci pour la précision. Dans ce cas, notre objectif est de développer une plateforme de réservation d'hôtels pour les entreprises qui ont besoin de réserver des chambres pour un grand nombre de personnes, ainsi que des salles de conférence et d'autres équipements pour des événements professionnels.
+
+Pour mieux visualiser l'objectif, nous travaillerons en étroite collaboration avec le client pour développer des maquettes du site web dès que possible. Ces maquettes comprendront des images et des dessins pour montrer la disposition et l'aspect général de la plateforme, ainsi que des captures d'écran pour illustrer les fonctionnalités clés.
+
+Nous commencerons par élaborer une page d'accueil attrayante qui présente les fonctionnalités principales de la plateforme et qui encourage les utilisateurs à s'inscrire. Ensuite, nous créerons des pages de recherche d'hôtels avec des filtres pour permettre aux utilisateurs de trouver facilement des hébergements adaptés à leurs besoins, tels que la taille de la chambre et la disponibilité des équipements.
+
+Nous développerons également une interface de réservation conviviale qui permettra aux utilisateurs de réserver rapidement des chambres et des équipements pour des événements professionnels. Pour faciliter le processus de réservation, nous intégrerons des systèmes de paiement en ligne sécurisés et des options de facturation pour permettre aux entreprises de gérer facilement leurs dépenses.
+
+Dans l'ensemble, notre solution proposera une plateforme de réservation d'hôtels conviviale et efficace pour les entreprises, en offrant des fonctionnalités clés telles que la recherche d'hôtels, la réservation de chambres et d'équipements, ainsi que des options de paiement et de facturation.
 
 ### 4. Objectif / valeur ajoutée du projet pour le client 
 L'objectif de ce projet est de développer une plate-forme en ligne conviviale et sécurisée pour la réservation d'hôtels qui permet aux utilisateurs de rechercher, de comparer et de réserver des hôtels, de gérer leurs comptes et de communiquer avec l'équipe d'assistance du site Web. La plate-forme offrira également aux propriétaires d'hôtels la possibilité d'ajouter leur hôtel au site Web, de gérer les informations de leur hôtel et de recevoir des notifications de réservations de clients. Le projet sera construit à l'aide des technologies Django, Vue et Bootstrap.
