@@ -58,6 +58,11 @@ Maria DB étant une amélioration de MySQL, cette dernière a des performance mo
 
 ## 2. Diagrammes
 [Schémas EA / Relationnel de la DB]
+### schéma relationnel
+![image](https://user-images.githubusercontent.com/86003342/223723234-3c8415df-c669-471f-8926-cfa2763dbc23.png)
+
+### schéma e.a.
+
 [Texte expliquant les diagrammes et justifiant les choix de conception]
 
 # Bibliographie
