@@ -44,6 +44,7 @@ De plus Django possède une grande flexibilité, une bonne évolutivité
 Maria DB
 
 1. Justification du choix
+
 MariaDB a de meilleur performance que PostgreSQL pour les requête simple, mais la tendance s'inverse pour les requêtes plus complexes. [8] [9]
 Maria DB étant une amélioration de MySQL, cette dernière a des performance moindres [10].
 
