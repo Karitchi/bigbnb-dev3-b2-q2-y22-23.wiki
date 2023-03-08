@@ -61,9 +61,6 @@ L'objectif de ce projet est de développer une plate-forme en ligne conviviale e
 5. Intégration avec d'autres systèmes : l'intégration du site Web avec d'autres systèmes, tels que des passerelles de paiement, peut être limitée par la disponibilité des API ou la compatibilité technique.
 6. Évolutivité : le site Web doit pouvoir gérer un grand nombre d'utilisateurs et de réservations, mais cela peut constituer une contrainte si l'architecture du site Web n'est pas correctement conçue pour évoluer.
 
-
-_[technologies, demandes du client, performances, budgétaires, langues, documentation, planning, etc...]_
-
 ### 6. Alternatives existantes
  booking, airbnb
 _[avec comparaisons d'autres applications similaires existantes + mise en valeur de ce projet-ci]_
