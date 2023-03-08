@@ -105,6 +105,9 @@ Le support et la maintenance de ce site Web comprendraient la garantie que le si
 ### page de réservation
 ![image](https://user-images.githubusercontent.com/86003342/223748300-5cfd0e00-37ef-407b-a522-adc417b8bcc1.png)
 
+### Page hotel
+
+![Screenshot 2023-03-09 005315](https://user-images.githubusercontent.com/92528553/223879517-043c3a35-29d0-47dc-ac01-2639db87ad17.png)
 
 # [Backlog](https://github.com/users/Karitchi/projects/4)
 
