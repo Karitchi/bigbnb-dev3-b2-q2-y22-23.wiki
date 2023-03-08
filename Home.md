@@ -12,7 +12,8 @@ Corentin Koninckx | CorentinKoninckx1T | [[Lien US]](https://github.com/users/Ka
 
 ## Description du projet
 
-Le but de ce projet est de développer un système de réservation d'hôtel qui permet aux utilisateurs de rechercher et réserver des hôtels en ligne. Le système doit être facile à utiliser, sécurisé et fournir des informations pertinentes sur les hôtels disponibles pour aider les utilisateurs à prendre des décisions éclairées.
+Le projet consiste à développer un site web de réservation d'hôtels destiné aux entreprises. Le site permettra aux clients de rechercher et de réserver des hôtels en ligne de manière transparente et conviviale. Les propriétaires d'hôtels pourront également gérer leurs listes d'hôtels et recevoir des réservations via le site. Les hôtels proposés seront tous adaptés aux besoins des entreprises, avec de nombreuses chambres et des salles de conférences. Le site sera exclusivement réservé aux entreprises.
+
 
 ## Technologies choisies
 
