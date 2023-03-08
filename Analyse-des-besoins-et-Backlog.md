@@ -33,7 +33,8 @@ _[prises de notes importantes, à mettre sur le wiki, même si brouillonnes, sou
 # Description du Projet
 
 ### 1. Contexte
-Le projet est un site Web de réservation d'hôtels qui fournit une plate-forme permettant aux clients de rechercher, de comparer et de réserver des hôtels en ligne. Le site Web vise à offrir une expérience transparente et conviviale aux clients tout en offrant aux propriétaires d'hôtels la possibilité de gérer leurs listes d'hôtels et de recevoir des réservations via le site.
+Le contexte de ce projet est celui du marché de l'hôtellerie d'affaires en ligne. Les entreprises ont besoin de trouver des hébergements pour leurs employés lors de leurs déplacements professionnels, que ce soit pour des réunions, des formations ou des salons professionnels. Le marché de l'hôtellerie d'affaires est donc en constante croissance et il est important de proposer une plate-forme en ligne performante pour répondre aux besoins des entreprises. Le projet vise à offrir une solution pratique et efficace pour la réservation d'hôtels destinés aux entreprises, tout en offrant aux propriétaires d'hôtels un moyen de promouvoir leurs offres auprès d'une clientèle professionnelle.
+
 
 ### 2. Description  du besoin 
 Le client a besoin d'un site Web pour son entreprise hôtelière qui permettra aux clients de rechercher, de comparer et de réserver facilement des chambres en ligne, tout en fournissant une plate-forme sécurisée pour effectuer des paiements et gérer les comptes d'utilisateurs. Le site Web devrait également permettre aux propriétaires d'hôtels d'ajouter leur hôtel au site Web et de gérer les informations et les photos de leur hôtel. L'objectif principal du projet est de fournir une plate-forme pratique et efficace permettant aux clients de trouver et de réserver des chambres d'hôtel, et aux propriétaires d'hôtels de gérer leurs listes.
