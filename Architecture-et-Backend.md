@@ -1,7 +1,7 @@
 # Architecture 
 
 ![diagram backend](https://user-images.githubusercontent.com/92528553/223557496-210545a4-8387-4e4b-b13e-64d491b16f74.png)
-Le frontend communique avec l'interface de l'API à l'aide de requêtes HTTP(GET, POST, DELETE, ADD, PUT). Celle-ci vont générer une demande à la base de donnée via le serveur Django. La base donnée va renvoyé les informations demandées sous forme de JSON. La page HTML sera générée cotée serveur où le JSON y sera intégré. Pour finir le browser du client affichera la page demandée.
+Le frontend communique avec l'interface de l'API à l'aide de requêtes HTTP(GET, POST, DELETE, PUT). Celle-ci vont générer une demande à la base de donnée via le serveur Django. La base donnée va renvoyé les informations demandées sous forme de JSON. La page HTML sera générée cotée serveur où le JSON y sera intégré. Pour finir le browser du client affichera la page demandée.
 
 
 # Backend
