@@ -23,12 +23,13 @@ Réunions de clôture: Nous organiserons une réunion de clôture pour présente
 _[prises de notes importantes, à mettre sur le wiki, même si brouillonnes, sous quelque forme que ce soit]_
 
 
-| Date         | Eléments discutés     | Feedback du client |
-|--------------|-----------------------|--------------------|
-|  test        |     test              |   test             |
-|              |                       |                    |
-|              |                       |                    |
-
+| Date         | Éléments discutés                                    | Feedback du client                                                        |
+|--------------|------------------------------------------------------|---------------------------------------------------------------------------|
+| xx-xx-xxxx   | Présentation de notre compréhension de leurs besoins | client satisfait de notre compréhension de ses besoins                    |
+|              | Présentation des fonctionnalités principales         | désire une interface accessible / questions sur la sécurité des paiements |
+|              | Explication de la sécurité des paiements             | satisfait                                                                 |
+|              | Discussion sur la création d'une interface conviviale| en attente des maquettes                                                  |
+|--------------|------------------------------------------------------|---------------------------------------------------------------------------|
 
 # Description du Projet
 
