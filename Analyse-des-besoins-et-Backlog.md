@@ -29,8 +29,10 @@ _[prises de notes importantes, à mettre sur le wiki, même si brouillonnes, sou
 |              | Présentation des fonctionnalités principales         | désire une interface accessible / questions sur la sécurité des paiements |
 |              | Explication de la sécurité des paiements             | satisfait                                                                 |
 |              | Discussion sur la création d'une interface conviviale| en attente des maquettes                                                  |
-|--------------|------------------------------------------------------|---------------------------------------------------------------------------|
-|              |                                                      |                                                                           |
+| xx-xx-xxxx   | Présentation des maquettes du site web               | veut ajouter certaines fonctionnalités pour rendre le site + accessible   |
+|              | Discussion sur l'accessibilité du site               | Désir d'avoir des filtres de recherche pour trier les résultats           |
+|              | sécurité des paiements et les options de facturation | Satisfaction quant à l'intégration de la sécurité des paiements           |
+|              | discussion interface propriétaire d'hôtel            | Accord sur la création d'une interface conviviale pour les propriétaires  |
 
 # Description du Projet
 
