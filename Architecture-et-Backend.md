@@ -11,8 +11,6 @@ Maria DB
 
 ## 1. Justification du choix 
 
-[Cette justification (et toutes celles qui suivent) doit être argumentée avec indication des sources utilisées (par ex. lien vers la biblio spécifiant le n° de la ressource). Elle doit mentionner les technologies concurrentes et indiquer en quoi celle choisie se démarque des autres.  Le choix effectué ne doit pas être trivial. 
-
 Notre choix s'est porté sur Django car:
 
 c'est un framework rapide comparé aux framework PHP comme Laravel [1] et même s'il est moins rapide que node JS avec son fonctionnement asynchrone, notre projet ne nécéssite pas forcement de fonctionner en asynchrone car peut de connexions simultanées et le taux de requête vers la base de donnée ne sera pas élevé [2][3][4].
