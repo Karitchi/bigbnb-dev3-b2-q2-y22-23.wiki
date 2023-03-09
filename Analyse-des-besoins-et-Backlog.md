@@ -25,7 +25,7 @@ _[prises de notes importantes, à mettre sur le wiki, même si brouillonnes, sou
 
 | Date         | Eléments discutés     | Feedback du client |
 |--------------|-----------------------|--------------------|
-|              |                       |                    |
+|  test        |     test              |   test             |
 |              |                       |                    |
 |              |                       |                    |
 
