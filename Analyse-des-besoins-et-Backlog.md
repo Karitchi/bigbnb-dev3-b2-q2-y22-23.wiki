@@ -30,6 +30,7 @@ _[prises de notes importantes, à mettre sur le wiki, même si brouillonnes, sou
 |              | Explication de la sécurité des paiements             | satisfait                                                                 |
 |              | Discussion sur la création d'une interface conviviale| en attente des maquettes                                                  |
 |--------------|------------------------------------------------------|---------------------------------------------------------------------------|
+|              |                                                      |                                                                           |
 
 # Description du Projet
 
