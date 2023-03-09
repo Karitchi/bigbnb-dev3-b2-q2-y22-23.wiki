@@ -25,11 +25,11 @@ _[prises de notes importantes, à mettre sur le wiki, même si brouillonnes, sou
 
 | Date         | Éléments discutés                                    | Feedback du client                                                        |
 |--------------|------------------------------------------------------|---------------------------------------------------------------------------|
-| xx-xx-xxxx   | Présentation de notre compréhension de leurs besoins | client satisfait de notre compréhension de ses besoins                    |
+| 19-02-2023   | Présentation de notre compréhension de leurs besoins | client satisfait de notre compréhension de ses besoins                    |
 |              | Présentation des fonctionnalités principales         | désire une interface accessible / questions sur la sécurité des paiements |
 |              | Explication de la sécurité des paiements             | satisfait                                                                 |
 |              | Discussion sur la création d'une interface conviviale| en attente des maquettes                                                  |
-| xx-xx-xxxx   | Présentation des maquettes du site web               | veut ajouter certaines fonctionnalités pour rendre le site + accessible   |
+| 03-03-2023   | Présentation des maquettes du site web               | veut ajouter certaines fonctionnalités pour rendre le site + accessible   |
 |              | Discussion sur l'accessibilité du site               | Désir d'avoir des filtres de recherche pour trier les résultats           |
 |              | sécurité des paiements et les options de facturation | Satisfaction quant à l'intégration de la sécurité des paiements           |
 |              | discussion interface propriétaire d'hôtel            | Accord sur la création d'une interface conviviale pour les propriétaires  |
