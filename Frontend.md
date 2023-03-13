@@ -5,9 +5,9 @@
 
 1. Justification du choix du framework JS
 
-Nous avons opté pour Vue.js, l'une des principales raisons est qu'il est facile à prendre en main notamment grâce aux expressions d'interpolation (aussi utilisées dans Angular) qui ne nous forcent pas à apprendre un langage de modèle propriétaire, la durée d’apprentissage du framework étant réduite, nous nous réservons plus de temps pour coder et donc réaliser nos objectifs. Ensuite Vue.js ayant une taille de package plus légère que les autres framework, les temps de chargement s'en retrouveront réduit, le site web ayant pour but d'avoir une grande visibilité auprès du public, il est donc important que le moteur de recherche lui offre un bon référencement, de plus si la page met trop de temps à charger, les visiteurs seront tentés de s'en aller sans même avoir vu le contenu du site.
+Nous avons opté pour Vue.js, l'une des principales raisons est qu'il est facile à prendre en main notamment grâce aux expressions d'interpolation (aussi utilisées dans Angular) qui ne nous forcent pas à apprendre un langage de modèle propriétaire, la durée d’apprentissage du framework étant réduite, nous nous réservons plus de temps pour coder et donc réaliser nos objectifs. Ensuite Vue.js ayant une taille de package plus légère que les autres framework, les temps de chargement s'en retrouveront réduits, le site web ayant pour but d'avoir une grande visibilité auprès du public, il est donc important que le moteur de recherche lui offre un bon référencement, de plus si la page met trop de temps à charger, les visiteurs seront tentés de s'en aller sans même avoir vu le contenu du site.
 
-2. Justification du choix pour la mise en oeuvre du CSS (Framework?)
+2. Justification du choix pour la mise en œuvre du CSS (Framework?)
 
 3. Organisation du code
 
