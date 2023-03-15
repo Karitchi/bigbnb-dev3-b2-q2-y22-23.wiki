@@ -11,11 +11,11 @@ Ensuite Vue.js ayant une taille de package plus légère que les autres framewor
 
 ## 2. Justification du choix pour la mise en œuvre du CSS (Framework?)
 Pour le framework css nous avons choisis Bootstrap pour les raisons suivantes:
-* Documentation complète : Bootstrap dispose d'une documentation détaillée et facile à comprendre qui fournit des exemples de code, des informations sur les composants, les styles et les fonctionnalités.
-* Compatibilité : Bootstrap est compatible avec la plupart des navigateurs modernes, ce qui garantit que les sites web construits avec Bootstrap fonctionnent de manière cohérente sur différentes plates-formes.
-* Responsivité : Bootstrap est conçu pour être sensible, ce qui signifie que les sites web créés avec Bootstrap s'adaptent facilement à différents appareils et tailles d'écran.
-* Facilité d'utilisation : Bootstrap offre une grande variété de composants prêts à l'emploi, tels que des boutons, des formulaires, des modèles, etc., qui peuvent être facilement personnalisés et intégrés dans un site web.
-* Rapidité de développement : Bootstrap permet aux développeurs de gagner du temps en fournissant une base de code prête à l'emploi, ce qui accélère le processus de développement et réduit les coûts.
+* Documentation : Bootstrap est livré avec une documentation détaillée et facile à comprendre qui fournit des exemples de code, des informations sur les composants, les styles et les fonctionnalités. Cela facilite la prise en main du framework et permet de gagner du temps dans le développement du site web.
+* Compatibilité : Bootstrap est compatible avec la plupart des navigateurs modernes, ce qui garantit que les sites web construits avec Bootstrap fonctionnent de manière cohérente sur différentes plates-formes. Cela assure une expérience utilisateur optimale pour tous les visiteurs du site.
+* Responsivité : Bootstrap est conçu pour être responsive, ce qui signifie que les sites web créés avec Bootstrap s'adaptent facilement à différents appareils et tailles d'écran. Cela permet d'offrir une expérience utilisateur homogène et de qualité sur tous les appareils.
+* Facilité d'utilisation : Bootstrap offre une grande variété de composants prêts à l'emploi, tels que des boutons, des formulaires, des modèles, etc., qui peuvent être facilement personnalisés et intégrés dans un site web. Cela permet de gagner du temps dans le développement et de garantir une cohérence dans le style du site.
+* Rapidité de développement : En utilisant Bootstrap, les développeurs peuvent gagner du temps en utilisant une base de code prête à l'emploi, ce qui accélère le processus de développement et réduit les coûts.
 ## 3. Organisation du code
 
 [Présentation de la structure/hiérarchie des fichiers et dossiers du code source du frontend]
