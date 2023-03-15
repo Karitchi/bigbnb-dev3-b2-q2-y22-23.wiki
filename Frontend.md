@@ -28,13 +28,13 @@ Pour le framework css nous avons choisis Bootstrap pour les raisons suivantes:
 
 [Explication du fonctionnement du frontend depuis une action utilisateur (clic sur un bouton, envoi de formulaire, ...) jusqu'à l'affichage du résultat. Prendre comme illustration une action qui nécessite un échange avec le backend]
 
-1. L'utilisateur interagit avec l'interface utilisateur du frontend, par exemple en cliquant sur un bouton ou en remplissant un formulaire.
+1.L'utilisateur interagit avec l'interface utilisateur du frontend, par exemple en cliquant sur un bouton ou en remplissant un formulaire.
 2.L'événement déclenché par l'utilisateur est capturé par le frontend, qui exécute une fonction associée à l'événement.
-3.     La fonction associée à l'événement peut inclure une requête HTTP(GET, POST, DELETE, PUT) vers l'API Django pour récupérer ou envoyer des données.
-4.     L'API Django reçoit la requête HTTP et traite la demande en utilisant les données envoyées dans la requête. Par exemple, si la demande est une requête GET pour récupérer des données depuis la base de données MariaDB, l'API Django va interroger la base de données et renvoyer les données sous forme de réponse HTTP.
-5.     La base de données MariaDB renvoie les informations demandées sous forme de JSON à l'API Django.
-6.     L'API Django renvoie la réponse HTTP, qui contient les données récupérées depuis la base de données, au frontend.
-7.     Le frontend reçoit la réponse HTTP contenant les données au format JSON.
-8.     Le frontend utilise les données JSON pour générer dynamiquement le contenu HTML de la page demandée, en utilisant des bibliothèques telles que jQuery ou React. La page HTML est générée côté serveur à partir des données JSON reçues.
-9.     Le serveur Django renvoie la page HTML générée au client.
-10.     Le navigateur du client reçoit la page HTML et l'affiche à l'utilisateur, qui peut ainsi voir le résultat de son action.
+3.La fonction associée à l'événement peut inclure une requête HTTP(GET, POST, DELETE, PUT) vers l'API Django pour récupérer ou envoyer des données.
+4.L'API Django reçoit la requête HTTP et traite la demande en utilisant les données envoyées dans la requête. Par exemple, si la demande est une requête GET pour récupérer des données depuis la base de données MariaDB, l'API Django va interroger la base de données et renvoyer les données sous forme de réponse HTTP.
+5.La base de données MariaDB renvoie les informations demandées sous forme de JSON à l'API Django.
+6.L'API Django renvoie la réponse HTTP, qui contient les données récupérées depuis la base de données, au frontend.
+7.Le frontend reçoit la réponse HTTP contenant les données au format JSON.
+8.Le frontend utilise les données JSON pour générer dynamiquement le contenu HTML de la page demandée, en utilisant des bibliothèques telles que jQuery ou React. La page HTML est générée côté serveur à partir des données JSON reçues.
+9.Le serveur Django renvoie la page HTML générée au client.
+10.Le navigateur du client reçoit la page HTML et l'affiche à l'utilisateur, qui peut ainsi voir le résultat de son action.
