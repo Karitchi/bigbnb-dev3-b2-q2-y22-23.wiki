@@ -13,7 +13,7 @@ Maria DB
 
 Notre choix s'est porté sur Django car:
 
-c'est un framework rapide comparé aux framework PHP comme Laravel [1] et même s'il est moins rapide que node JS avec son fonctionnement asynchrone, notre projet ne nécéssite pas forcement de fonctionner en asynchrone car peut de connexions simultanées et le taux de requête vers la base de donnée ne sera pas élevé [2][3][4].
+c'est un framework rapide comparé aux framework PHP comme Laravel [1] et même s'il est moins rapide que node JS avec son fonctionnement asynchrone, notre projet ne nécéssite pas forcement de fonctionner en asynchrone car peu de connexions simultanées et le taux de requête vers la base de donnée ne sera pas élevé [2][3][4].
 
 Niveau sécurité, Django est plus performant que ses concurants laravel et node JS [5].
 
