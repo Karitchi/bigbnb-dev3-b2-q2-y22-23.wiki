@@ -11,13 +11,11 @@ Ensuite Vue.js ayant une taille de package plus légère que les autres framewor
 
 ## 2. Justification du choix pour la mise en œuvre du CSS (Framework?)
 Pour le framework css nous avons choisis Bootstrap pour les raisons suivantes:
-* Disponibilité : Bootstrap est un framework open source qui est facilement disponible et peut être utilisé gratuitement.
 * Documentation complète : Bootstrap dispose d'une documentation détaillée et facile à comprendre qui fournit des exemples de code, des informations sur les composants, les styles et les fonctionnalités.
 * Compatibilité : Bootstrap est compatible avec la plupart des navigateurs modernes, ce qui garantit que les sites web construits avec Bootstrap fonctionnent de manière cohérente sur différentes plates-formes.
 * Responsivité : Bootstrap est conçu pour être sensible, ce qui signifie que les sites web créés avec Bootstrap s'adaptent facilement à différents appareils et tailles d'écran.
 * Facilité d'utilisation : Bootstrap offre une grande variété de composants prêts à l'emploi, tels que des boutons, des formulaires, des modèles, etc., qui peuvent être facilement personnalisés et intégrés dans un site web.
 * Rapidité de développement : Bootstrap permet aux développeurs de gagner du temps en fournissant une base de code prête à l'emploi, ce qui accélère le processus de développement et réduit les coûts.
-* Communauté active : Bootstrap a une communauté active de développeurs qui fournissent un support continu, des mises à jour et des corrections de bogues, ce qui garantit que le framework est constamment amélioré et mis à jour.
 ## 3. Organisation du code
 
 [Présentation de la structure/hiérarchie des fichiers et dossiers du code source du frontend]
