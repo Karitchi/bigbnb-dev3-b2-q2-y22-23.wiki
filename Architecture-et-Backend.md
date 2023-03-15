@@ -54,17 +54,18 @@ Maria DB étant une amélioration de MySQL, cette dernière a des performance mo
 6. Coût : MariaDB est une base de données open source et gratuite. Elle peut être téléchargée et utilisée gratuitement, ce qui peut réduire les coûts pour votre projet.
 
 ## 2. Gestions des rôles et des permissions
-### visiteur
+### Visiteur
 - Visionner les pages des hotels
 
-### visiteur connecté
+### Visiteur connecté
 - Visionner les pages des hotels
 - Faire un commentaire ou une review d'un hotel
 - Consulter mon historique de réservation
 - Mettre un hotel dans mes favoris
 - Faire un réservation
 - Faire un paiement
-### hote
+
+### Hôte
 - Visionner les pages des hotels
 - Créer un hotel
 - Supprimer hotel
@@ -72,7 +73,7 @@ Maria DB étant une amélioration de MySQL, cette dernière a des performance mo
 - Consulter les réservation pour mes hotels
 - Accepter une demande de réservation
 		
-### administrateur
+### Administrateur
 - Accèss interface de gestion du site web
 - Accès base de donnée
 - Gestion des utilisateurs et des permissions
