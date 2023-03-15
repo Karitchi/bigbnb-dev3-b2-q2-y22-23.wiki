@@ -25,8 +25,6 @@ Pour le framework css nous avons choisis Bootstrap pour les raisons suivantes:
 
 ## 5.  Fonctionnement
 
-[Explication du fonctionnement du frontend depuis une action utilisateur (clic sur un bouton, envoi de formulaire, ...) jusqu'à l'affichage du résultat. Prendre comme illustration une action qui nécessite un échange avec le backend]
-
 1. L'utilisateur interagit avec l'interface utilisateur du frontend, par exemple en cliquant sur un bouton ou en remplissant un formulaire.
 
 2. L'événement déclenché par l'utilisateur est capturé par le frontend, qui exécute une fonction associée à l'événement.
