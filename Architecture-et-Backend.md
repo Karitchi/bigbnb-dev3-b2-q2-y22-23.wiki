@@ -35,7 +35,7 @@ De plus Django possède une grande flexibilité, une bonne évolutivité
 [Explication textuelle du diagramme de classes]
 
 ## 4. Fonctionnement
-Le frontend communique avec l'interface de l'API à l'aide de requêtes HTTP(GET, POST, DELETE, ADD, PUT). Celle-ci vont générer une demande à la base de donnée via le serveur Django. La base donnée va renvoyé les informations demandées sous forme de JSON. La page HTML sera générée cotée serveur où le JSON y sera intégré. Pour finir le browser du client affichera la page demandée.
+Le frontend communique avec l'interface de l'API à l'aide de requêtes HTTP(GET, POST, DELETE, PUT). Celle-ci vont générer une demande à la base de donnée via le serveur Django. La base donnée va renvoyé les informations demandées sous forme de JSON. La page HTML sera générée cotée serveur où le JSON y sera intégré. Pour finir le browser du client affichera la page demandée.
 
 
 # Base de données 
@@ -53,8 +53,32 @@ Maria DB étant une amélioration de MySQL, cette dernière a des performance mo
 5. Évolutivité : MariaDB peut gérer des bases de données de grande taille et est conçue pour être évolutive. Elle peut gérer des charges de travail importantes avec des performances élevées.
 6. Coût : MariaDB est une base de données open source et gratuite. Elle peut être téléchargée et utilisée gratuitement, ce qui peut réduire les coûts pour votre projet.
 
+## 2. Gestions des rôles et des permission
+	### visiteur
+		- Visionner les pages des hotels
+		
+	### visiteur connecté
+		- Visionner les pages des hotels
+		- Faire un commentaire ou une review d'un hotel
+		- Consulter mon historique de réservation
+		- Mettre un hotel dans mes favoris
+		- Faire un réservation
+		- Faire un paiement
+	### hote
+		- Visionner les pages des hotels
+		- Créer un hotel
+		- Supprimer hotel
+		- Modifier hotel
+		- Consulter les réservation pour mes hotels
+		- Accepter une demande de réservation
+		
+	### administrateur
+		- Accèss interface de gestion du site web
+		- Accès base de donnée
+		- Gestion des utilisateurs et des permissions
+		- Consulter la page d'un hotel
 
-## 2. Diagrammes
+## 3. Diagrammes
 [Schémas EA / Relationnel de la DB]
 ### schéma relationnel
 ![image](https://user-images.githubusercontent.com/86003342/223776357-aae923e5-feae-4af7-b75b-6d1a04a67e7c.png)
