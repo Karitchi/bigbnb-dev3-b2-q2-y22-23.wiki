@@ -41,8 +41,8 @@ Pour le framework css nous avons choisis Bootstrap pour les raisons suivantes:
 
 7. Le frontend reçoit la réponse HTTP contenant les données au format JSON.
 
-8. Le frontend utilise les données JSON pour générer dynamiquement le contenu HTML de la page demandée, en utilisant des bibliothèques telles que jQuery ou React. La page HTML est générée côté serveur à partir des données JSON reçues.
+8. Le frontend utilise les technologies Bootstrap et Vue.js pour générer dynamiquement le contenu HTML de la page demandée à partir des données JSON reçues.
 
-9. Le serveur Django renvoie la page HTML générée au client.
+9. Le navigateur du client reçoit la page HTML et l'affiche à l'utilisateur, qui peut ainsi voir le résultat de son action.
 
-10. Le navigateur du client reçoit la page HTML et l'affiche à l'utilisateur, qui peut ainsi voir le résultat de son action.
+Il est important de noter que la page HTML est générée du côté client et non du côté serveur. Les technologies Bootstrap et Vue.js sont utilisées pour générer la page HTML dynamiquement en utilisant les données JSON reçues du serveur Django.
