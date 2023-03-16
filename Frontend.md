@@ -1,4 +1,4 @@
-# Frontend 
+# Frontend
 
 **[Technologie(s) choisie(s)]**
 
@@ -16,8 +16,23 @@ Pour le framework css nous avons choisis Bootstrap pour les raisons suivantes:
 * Facilité d'utilisation : Bootstrap offre une grande variété de composants prêts à l'emploi, tels que des boutons, des formulaires, des modèles, etc., qui peuvent être facilement personnalisés et intégrés dans un site web. Ça va nous permettre de gagner du temps dans le développement et de garantir une cohérence dans le style du site.
 * Inconvénients : Bootstrap ne nous permet pas une grande flexibilité, on a pas une grosse liberté de personnalisation des éléments mais nous visons quelque chose de simple et efficace, étant donné que nous avons prévu de rester sobre dans le style du site, ça ne devrait pas poser problème.
 ## 3. Organisation du code
-
-[Présentation de la structure/hiérarchie des fichiers et dossiers du code source du frontend]
+**Vue** a l'avantage de laisser pas mal de libertés concernant sa structure de projet.
+Nous nous sommes basés sur l'exemple repris sur le guide de **Vue**¹, de la
+structure de base d'un projet **Vue**, ainsi que
+des exemples de projet de **Vue** de GitHub². Pour **Bootstrap**, nous allons l'ajouter via la
+balise ``<style``.
+```
+├── index.html
+├── main.js
+├── assets
+│   ├── logo.png
+│   └── ...
+└── components
+    ├── App.vue
+    ├── Hotel.vue
+    ├── Reservation.vue
+    └── ...
+```
 
 ## 4. Apparence
 
@@ -44,3 +59,7 @@ Pour le framework css nous avons choisis Bootstrap pour les raisons suivantes:
 9. Le navigateur du client reçoit la page HTML et l'affiche à l'utilisateur, qui peut ainsi voir le résultat de son action.
 
 Il est important de noter que la page HTML est générée du côté client et non du côté serveur. Les technologies Bootstrap et Vue.js sont utilisées pour générer la page HTML dynamiquement en utilisant les données JSON reçues du serveur Django.
+
+## 6. Bibliographie 
+1. [Exemple de structure de projet Vue](https://vuex.vuejs.org/guide/structure.html)
+2. [Exemple de petits projets Vue](https://github.com/vuejs/vuex/tree/main/examples/classic)
