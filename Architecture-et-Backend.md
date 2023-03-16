@@ -1,4 +1,4 @@
-# Architecture 
+# Architecture
 
 ![diagram backend](https://user-images.githubusercontent.com/92528553/223557496-210545a4-8387-4e4b-b13e-64d491b16f74.png)
 Le frontend communique avec l'interface de l'API à l'aide de requêtes HTTP(GET, POST, DELETE, PUT). Celle-ci vont générer une demande à la base de donnée via le serveur Django. La base donnée va renvoyé les informations demandées sous forme de JSON. La page HTML sera générée cotée serveur où le JSON y sera intégré. Pour finir le browser du client affichera la page demandée.
@@ -9,7 +9,7 @@ Le frontend communique avec l'interface de l'API à l'aide de requêtes HTTP(GET
 Django
 Maria DB
 
-## 1. Justification du choix 
+## 1. Justification du choix
 
 Notre choix s'est porté sur Django car:
 
@@ -31,21 +31,21 @@ De plus Django possède une grande flexibilité, une bonne évolutivité
 
 ## 3. Diagramme de classes UML
 
-[Diagramme de classes] 
+[Diagramme de classes]
 [Explication textuelle du diagramme de classes]
 
 ## 4. Fonctionnement
 Le frontend communique avec l'interface de l'API à l'aide de requêtes HTTP(GET, POST, DELETE, PUT). Celle-ci vont générer une demande à la base de donnée via le serveur Django. La base donnée va renvoyé les informations demandées sous forme de JSON. La page HTML sera générée cotée serveur où le JSON y sera intégré. Pour finir le browser du client affichera la page demandée.
 
 
-# Base de données 
+# Base de données
 
 Maria DB
 
 ## 1. Justification du choix
 
 1. MariaDB a de meilleur performance que PostgreSQL pour les requête simple, mais la tendance s'inverse pour les requêtes plus complexes. [8] [9]
-Maria DB étant une amélioration de MySQL, cette dernière a des performance moindres [10].
+   Maria DB étant une amélioration de MySQL, cette dernière a des performance moindres [10].
 
 2. Fiabilité et stabilité : MariaDB est une base de données open source qui est largement utilisée dans de nombreuses entreprises et organisations, y compris Google, Wikipedia, WordPress, etc. Elle est connue pour être fiable, stable et performante.
 3. Facilité d'utilisation : MariaDB est facile à installer, à configurer et à utiliser. Elle est compatible avec de nombreuses plates-formes et langages de programmation.
@@ -62,7 +62,7 @@ Maria DB étant une amélioration de MySQL, cette dernière a des performance mo
 - Faire un commentaire ou une review d'un hotel
 - Consulter mon historique de réservation
 - Mettre un hotel dans mes favoris
-- Faire un réservation
+- Faire une réservation
 - Faire un paiement
 
 ### Hôte
@@ -70,23 +70,37 @@ Maria DB étant une amélioration de MySQL, cette dernière a des performance mo
 - Créer un hotel
 - Supprimer hotel
 - Modifier hotel
-- Consulter les réservation pour mes hotels
+- Consulter les réservations pour mes hotels
 - Accepter une demande de réservation
-		
 ### Administrateur
-- Accèss interface de gestion du site web
+- Accès interface de gestion du site web
 - Accès base de donnée
 - Gestion des utilisateurs et des permissions
 - Consulter la page d'un hotel
 
 ## 3. Diagrammes
-[Schémas EA / Relationnel de la DB]
-### schéma relationnel
-![image](https://user-images.githubusercontent.com/86003342/223776357-aae923e5-feae-4af7-b75b-6d1a04a67e7c.png)
+### Schéma relationnel
+![Schéma DB](https://i.imgur.com/gRVpBLf.png)
 
-### schéma e.a.
+### Schéma e.a.
+![Diagramme UML](https://i.imgur.com/Ad5Lkb0.png)
+- #### City - Hotel :
+  Un hôtel va toujours se trouver dans une ville, il ne peut donc pas exister sans
+  ville. Par contre, une ville peut exister sans hôtel.
+- #### Hotelier - Hotel :
+  Un hôtelier doit devoir posséder au moins un hôtel pour pouvoir être
+  hôtelier et un hôtel doit toujours avoir un hôtelier.
+- #### Hotelier - User :
+  Un hôtelier est un utilisateur, mais ayant un ou des hôtels. Il possède
+  donc les mêmes données qu'un utilisateur sans hôtel.
 
-[Texte expliquant les diagrammes et justifiant les choix de conception]
+- #### Booking - User :
+  Un utilisateur peut faire une réservation (booking). Il n'est pas obligé
+  d'en faire et peut en faire plusieurs à la fois.
+- #### Booking - Hotel :
+  Une réservation (booking) ne peut se faire que sur un hôtel, par contre
+  un hôtel peut avoir plusieurs réservations.
+
 
 # Bibliographie
 ### [1] Cabot, Django vs Laravel: A Comparison of Web Application Frameworks, https://www.cabotsolutions.com/django-vs-laravel-a-comparison-of-web-application-frameworks, consulté le 07/03/23
