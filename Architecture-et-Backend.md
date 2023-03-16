@@ -21,7 +21,8 @@ Le modèle MVP permet de créer des modules ce qui rend les "views" réutilisabl
 
 De plus Django possède une grande flexibilité, une bonne évolutivité
 
-![Recap](https://user-images.githubusercontent.com/92528553/223571322-cf870726-13fa-4cdc-a108-60940b3c6cd7.png) [7]
+![Screenshot 2023-03-16 082855](https://user-images.githubusercontent.com/92528553/225545418-1f95963c-3fd1-4511-98b4-a6641988cbec.png)
+ [7]
 
 
 ## 2. Organisation du code
