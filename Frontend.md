@@ -66,3 +66,4 @@ Il est important de noter que la page HTML est générée du côté client et no
 ## 6. Bibliographie 
 1. [Exemple de structure de projet Vue](https://vuex.vuejs.org/guide/structure.html)
 2. [Exemple de petits projets Vue](https://github.com/vuejs/vuex/tree/main/examples/classic)
+3. [comparaison front end js](https://blog.code-jobs.io/tout-savoir-frameworks-javascript/)
