@@ -8,6 +8,9 @@ Nous avons opté pour Vue.js, l'une des principales raisons est qu'il est facile
 
 Ensuite Vue.js ayant une taille de package plus légère que les autres framework, les temps de chargement s'en retrouveront réduits, le site web ayant pour but d'avoir une grande visibilité auprès du public, il est donc important que le moteur de recherche lui offre un bon référencement, de plus si la page met trop de temps à charger, les visiteurs seront tentés de s'en aller sans même avoir vu le contenu du site.
 
+![image](https://user-images.githubusercontent.com/92695025/227017542-fcb1273c-0b57-4a10-948c-4ab130684604.png)
+
+
 ## 2. Justification du choix pour la mise en œuvre du CSS (Framework?)
 Pour le framework css nous avons choisis Bootstrap pour les raisons suivantes:
 * Documentation : Bootstrap est livré avec une documentation détaillée et facile à comprendre qui fournit des exemples de code, des informations sur les composants, les styles et les fonctionnalités. Encore une fois on vise une prise en main facile et rapide du framework.
