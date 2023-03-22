@@ -36,8 +36,9 @@ De plus Django possède une grande flexibilité, une bonne évolutivité
 [Explication textuelle du diagramme de classes]
 
 ## 4. Fonctionnement
-Le frontend communique avec l'interface de l'API à l'aide de requêtes HTTP(GET, POST, DELETE, PUT). Celle-ci vont générer une demande à la base de donnée via le serveur Django. La base donnée va renvoyé les informations demandées sous forme de JSON. La page HTML sera générée cotée serveur où le JSON y sera intégré. Pour finir le browser du client affichera la page demandée.
+Le frontend communique avec l'interface de l'API à l'aide de requêtes HTTP(GET, POST, DELETE, PUT). Celle-ci vont générer une demande à la base de donnée via le serveur Django. La base donnée va renvoyé les informations demandées sous forme de JSON. La page HTML sera générée coté front end à partir des données contenues dans les informations sous JSON. Pour finir le browser du client affichera la page demandée.
 
+exemple:
 
 # Base de données
 
