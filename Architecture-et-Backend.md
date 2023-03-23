@@ -40,19 +40,19 @@ Le frontend communique avec l'interface de l'API à l'aide de requêtes HTTP(GET
 
 exemple:
 
-Le frontend envoie une requête HTTP à l'interface de l'API. Les types de requêtes HTTP possibles sont GET, POST, DELETE et PUT.
+1. Le frontend envoie une requête HTTP à l'interface de l'API. Les types de requêtes HTTP possibles sont GET, POST, DELETE et PUT.
 
-L'interface de l'API reçoit la requête HTTP et la transmet au serveur Django pour traiter la demande. Les réponses HTTP possibles à cette étape sont des codes de statut de réponse, tels que 200 OK, 404 Not Found ou 500 Internal Server Error.
+2. L'interface de l'API reçoit la requête HTTP et la transmet au serveur Django pour traiter la demande. Les réponses HTTP possibles à cette étape sont des codes de statut de réponse, tels que 200 OK, 404 Not Found ou 500 Internal Server Error.
 
-Le serveur Django accède à la base de données pour récupérer les informations demandées. Les réponses HTTP possibles à cette étape sont des codes de statut de réponse, tels que 200 OK, 404 Not Found ou 500 Internal Server Error.
+3. Le serveur Django accède à la base de données pour récupérer les informations demandées. Les réponses HTTP possibles à cette étape sont des codes de statut de réponse, tels que 200 OK, 404 Not Found ou 500 Internal Server Error.
 
-La base de données renvoie les informations demandées sous forme de JSON au serveur Django. Les réponses HTTP possibles à cette étape sont des codes de statut de réponse, tels que 200 OK, 404 Not Found ou 500 Internal Server Error.
+4. La base de données renvoie les informations demandées sous forme de JSON au serveur Django. Les réponses HTTP possibles à cette étape sont des codes de statut de réponse, tels que 200 OK, 404 Not Found ou 500 Internal Server Error.
 
-Le serveur Django génère la page HTML en incorporant les données JSON dans le code HTML. Les réponses HTTP possibles à cette étape sont des codes de statut de réponse, tels que 200 OK, 404 Not Found ou 500 Internal Server Error.
+5. Le serveur Django génère la page HTML en incorporant les données JSON dans le code HTML. Les réponses HTTP possibles à cette étape sont des codes de statut de réponse, tels que 200 OK, 404 Not Found ou 500 Internal Server Error.
 
-Le serveur envoie la page HTML au navigateur du client en réponse à la requête HTTP initiale. Les réponses HTTP possibles à cette étape sont des codes de statut de réponse, tels que 200 OK, 404 Not Found ou 500 Internal Server Error.
+6. Le serveur envoie la page HTML au navigateur du client en réponse à la requête HTTP initiale. Les réponses HTTP possibles à cette étape sont des codes de statut de réponse, tels que 200 OK, 404 Not Found ou 500 Internal Server Error.
 
-Le navigateur du client affiche la page HTML générée par le serveur Django. Aucune réponse HTTP n'est nécessaire à cette étape, car la page HTML est déjà affichée dans le navigateur.
+7. Le navigateur du client affiche la page HTML générée par le serveur Django. Aucune réponse HTTP n'est nécessaire à cette étape, car la page HTML est déjà affichée dans le navigateur.
 
 # Base de données
 
