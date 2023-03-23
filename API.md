@@ -1,21 +1,17 @@
 # API
 
-[Explication des choix de conception de l'API : Principes de nommage, technologie utilisée, outils,...]
+Nous avons décidé d'utiliser Django pour concevoir l'API sans son ORM dans un but 
+de plus grande liberté.
 
-[Lien vers la liste des endpoints documentés](https://github.com/EphecLLN/Dev-Web-2023/wiki/Documentation-de-l'API)
+Dans la plupart des endpoints, l'utilisateur devra être connecté (*soit en tant que client,
+soit en tant qu'hôtelier, dépendant de la ressource*). 
+Par exemple, pour accéder aux informations d'un client, celui-ci devra être connecté
+et seul lui pourra voir/modifier ses informations. Pour représenter la connexion d'un
+client **OAuth2** est actuellement utilisé (*même si ce n'est peut-être la manière
+définitive de se connecter*).
 
-[ Pour rappel : 
+**Swagger** a été choisi pour documenter l'API, car permettant beaucoup de liberté.
 
+Pour tester l'API, **Postman** a été choisi.
 
-
-- Les choix de conception de l'API sont expliqués sur le Wiki : Ressources exposées, choix de nommage, technologie utilisée… Les noms et conventions utilisés sont cohérents.
-- La documentation de l'API est accessible depuis le Wiki.  Elle est claire et bien organisée. 
-- "Pour chaque ressource, une section détaille : 
-  - la description de la ressource
-  - les endpoints associés et les méthodes pour y accéder
-  - les éventuels paramètres disponibles
-  - un exemple de requête
-  - un exemple de réponse"
-- L'API respecte globalement les principes REST
-- Le groupe peut présenter un exemple fonctionnel de endpoint de l'API (par ex. avec curl).  Tous les étudiants peuvent en expliquer le fonctionnement.  
-- Le groupe utilise un outil adéquat dédié pour tester son API lors du développement]
+[Lien vers la liste des endpoints documentés](https://app.swaggerhub.com/apis/MachiganMC/big_bnb/0.0.1#/)
