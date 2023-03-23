@@ -32,8 +32,24 @@ De plus Django possède une grande flexibilité, une bonne évolutivité
 
 ## 3. Diagramme de classes UML
 
-[Diagramme de classes]
-[Explication textuelle du diagramme de classes]
+### Schéma e.a.
+![Diagramme UML](https://i.imgur.com/Ad5Lkb0.png)
+- #### City - Hotel :
+  Un hôtel va toujours se trouver dans une ville, il ne peut donc pas exister sans
+  ville. Par contre, une ville peut exister sans hôtel.
+- #### Hotelier - Hotel :
+  Un hôtelier doit devoir posséder au moins un hôtel pour pouvoir être
+  hôtelier et un hôtel doit toujours avoir un hôtelier.
+- #### Hotelier - User :
+  Un hôtelier est un utilisateur, mais ayant un ou des hôtels. Il possède
+  donc les mêmes données qu'un utilisateur sans hôtel.
+
+- #### Booking - User :
+  Un utilisateur peut faire une réservation (booking). Il n'est pas obligé
+  d'en faire et peut en faire plusieurs à la fois.
+- #### Booking - Hotel :
+  Une réservation (booking) ne peut se faire que sur un hôtel, par contre
+  un hôtel peut avoir plusieurs réservations.
 
 ## 4. Fonctionnement
 Le frontend communique avec l'interface de l'API à l'aide de requêtes HTTP(GET, POST, DELETE, PUT). Celle-ci vont générer une demande à la base de donnée via le serveur Django. La base donnée va renvoyé les informations demandées sous forme de JSON. La page HTML sera générée coté front end à partir des données contenues dans les informations sous JSON. Pour finir le browser du client affichera la page demandée.
@@ -98,24 +114,7 @@ Maria DB
 ### Schéma relationnel
 ![Schéma DB](https://i.imgur.com/gRVpBLf.png)
 
-### Schéma e.a.
-![Diagramme UML](https://i.imgur.com/Ad5Lkb0.png)
-- #### City - Hotel :
-  Un hôtel va toujours se trouver dans une ville, il ne peut donc pas exister sans
-  ville. Par contre, une ville peut exister sans hôtel.
-- #### Hotelier - Hotel :
-  Un hôtelier doit devoir posséder au moins un hôtel pour pouvoir être
-  hôtelier et un hôtel doit toujours avoir un hôtelier.
-- #### Hotelier - User :
-  Un hôtelier est un utilisateur, mais ayant un ou des hôtels. Il possède
-  donc les mêmes données qu'un utilisateur sans hôtel.
 
-- #### Booking - User :
-  Un utilisateur peut faire une réservation (booking). Il n'est pas obligé
-  d'en faire et peut en faire plusieurs à la fois.
-- #### Booking - Hotel :
-  Une réservation (booking) ne peut se faire que sur un hôtel, par contre
-  un hôtel peut avoir plusieurs réservations.
 
 
 # Bibliographie
