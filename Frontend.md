@@ -8,6 +8,8 @@ Nous avons opté pour Vue.js, l'une des principales raisons est qu'il est facile
 
 Ensuite Vue.js ayant une taille de package plus légère que les autres framework, les temps de chargement s'en retrouveront réduits, le site web ayant pour but d'avoir une grande visibilité auprès du public, il est donc important que le moteur de recherche lui offre un bon référencement, de plus si la page met trop de temps à charger, les visiteurs seront tentés de s'en aller sans même avoir vu le contenu du site.
 
+Dernière chose, Vue.js est plutôt stable, à l'inverse de Angular qui effectue parfois des gros revirements dans le développement de son code et qui casse les projets des développeurs travaillant avec Angular.
+
 ![image](https://user-images.githubusercontent.com/92695025/227017542-fcb1273c-0b57-4a10-948c-4ab130684604.png)
 
 
