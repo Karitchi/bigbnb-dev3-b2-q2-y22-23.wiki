@@ -91,3 +91,6 @@ Il est important de noter que la page HTML est générée du côté client et no
 3. [comparaison front end js](https://blog.code-jobs.io/tout-savoir-frameworks-javascript/)
 4. [comparaison bootstrap / tailwind](https://www.reddit.com/user/Sys_Rex/comments/yut1w2/bootstrap_vs_tailwind_css_comparison/)
 5. [comparaison bootstrap / bulma](https://code.pieces.app/blog/bootstrap-bulma)
+6. [Docu Bootstrap](https://getbootstrap.com/docs/3.3/getting-started/)
+7. [Docu Vue.js](https://vuejs.org/guide/quick-start.html)
+8. [Les requêtes HTTP expliquées simplement](https://www.ionos.fr/digitalguide/hebergement/aspects-techniques/requete-http/)
