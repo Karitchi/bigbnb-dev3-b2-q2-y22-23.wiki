@@ -18,6 +18,17 @@ Pour le framework css nous avons choisis Bootstrap pour les raisons suivantes:
 * Responsivité : Bootstrap est conçu pour être responsive, ce qui signifie que les sites web créés avec Bootstrap s'adaptent facilement à différents appareils et tailles d'écran.
 * Facilité d'utilisation : Bootstrap offre une grande variété de composants prêts à l'emploi, tels que des boutons, des formulaires, des modèles, etc., qui peuvent être facilement personnalisés et intégrés dans un site web. Ça va nous permettre de gagner du temps dans le développement et de garantir une cohérence dans le style du site.
 * Inconvénients : Bootstrap ne nous permet pas une grande flexibilité, on a pas une grosse liberté de personnalisation des éléments mais nous visons quelque chose de simple et efficace, étant donné que nous avons prévu de rester sobre dans le style du site, ça ne devrait pas poser problème.
+Le package est imposant mais il est possible de n'importer que ce dont nous avons besoin.
+
+## exemple:
+
+importation de la grille Bootstrap (html):
+<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap-grid.min.css">
+
+importation bouton/modals (Javascrypt):
+import { Modal, Button } from 'bootstrap';
+
+on peut tout aussi bien importer dans l'html que dans la partie JavaScript.
 
 ![image](https://user-images.githubusercontent.com/92695025/227069780-a2a0e233-f50d-4348-88b5-55e9df346f8c.png)
 
