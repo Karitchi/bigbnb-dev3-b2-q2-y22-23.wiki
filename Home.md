@@ -30,7 +30,7 @@ Le projet consiste à développer un site web de réservation d'hôtels destiné
 * [Gestionnaire de tâches](https://github.com/users/Karitchi/projects/4)
 * [Gestionnaire de temps](clockify)
 * [Fichier de suivi](https://url_to_fill)
-* [Documentation de l'API](https://url_to_fill)
+* [Documentation de l'API](https://app.swaggerhub.com/apis/MachiganMC/big_bnb/0.0.1#/)
 * [Vidéo de présentation du projet final](https://url_to_fill)
 * ...
 
