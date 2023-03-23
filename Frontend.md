@@ -18,6 +18,12 @@ Pour le framework css nous avons choisis Bootstrap pour les raisons suivantes:
 * Responsivité : Bootstrap est conçu pour être responsive, ce qui signifie que les sites web créés avec Bootstrap s'adaptent facilement à différents appareils et tailles d'écran.
 * Facilité d'utilisation : Bootstrap offre une grande variété de composants prêts à l'emploi, tels que des boutons, des formulaires, des modèles, etc., qui peuvent être facilement personnalisés et intégrés dans un site web. Ça va nous permettre de gagner du temps dans le développement et de garantir une cohérence dans le style du site.
 * Inconvénients : Bootstrap ne nous permet pas une grande flexibilité, on a pas une grosse liberté de personnalisation des éléments mais nous visons quelque chose de simple et efficace, étant donné que nous avons prévu de rester sobre dans le style du site, ça ne devrait pas poser problème.
+
+![image](https://user-images.githubusercontent.com/92695025/227069780-a2a0e233-f50d-4348-88b5-55e9df346f8c.png)
+
+![image](https://user-images.githubusercontent.com/92695025/227070523-7afe0eab-0ffc-499a-b642-47b7b20d7a04.png)
+
+
 ## 3. Organisation du code
 **Vue** a l'avantage de laisser pas mal de libertés concernant sa structure de projet.
 Nous nous sommes basés sur l'exemple repris sur le guide de **Vue**¹, de la
