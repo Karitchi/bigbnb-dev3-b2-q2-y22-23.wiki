@@ -25,10 +25,13 @@ Le package est imposant mais il est possible de n'importer que ce dont nous avon
 ## exemple:
 
 importation de la grille Bootstrap (html):
+```html
 <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap-grid.min.css">
-
+```
 importation bouton/modals (Javascrypt):
+```js
 import { Modal, Button } from 'bootstrap';
+```
 
 on peut tout aussi bien importer dans l'html que dans la partie JavaScript.
 
