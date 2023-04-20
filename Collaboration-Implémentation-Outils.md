@@ -12,7 +12,11 @@ Nous utilisons Git pour suivre le code et permettre une collaboration efficace e
 
 ## Git 
 
-On travaille de manière à créer une nouvelle branche à chaque fois que l'on se lance sur une nouvelle fonctionnalité, on garde une branche Main sur laquelle on merge toutes nos branches de fonctionnalités.
+Nous avons choisi Git comme outil de gestion de versions et de collaboration pour notre projet. Nous avons mis en place une stratégie de gestion de branches pour nous assurer de travailler de manière ordonnée et de faciliter la collaboration. Ainsi, chaque fois qu'un membre du groupe se lance sur une nouvelle fonctionnalité, il crée une nouvelle branche à partir de la branche "Main" pour travailler sur cette fonctionnalité. Une fois la fonctionnalité terminée, la branche est fusionnée avec la branche "Main". Cela permet de garder une version stable de notre code sur la branche "Main" tout en travaillant sur de nouvelles fonctionnalités sur des branches séparées.
+
+Nous avons également mis en place des push réguliers pour mettre à jour le code sur la branche "Main" et pour fusionner les branches de fonctionnalités. Cela permet de s'assurer que chaque membre du groupe travaille avec la dernière version du code et évite les conflits de versions. Nous utilisons également les commentaires de commit pour garder une trace des modifications apportées à chaque fichier et pour faciliter la communication entre les membres du groupe.
+
+En utilisant Git comme outil de gestion de versions et de collaboration, nous sommes en mesure de travailler efficacement en équipe, de suivre l'évolution de notre code et de nous assurer que chaque membre du groupe est au courant des modifications apportées au code.
 
 ## Gestionnaire de tâches
 
@@ -28,7 +32,7 @@ Notre principal outil de communication est Discord, où nous avons créé un ser
 
 ## Outils de développement
 
-pyCharm et VsCode selon les menbres du groupe, chacun à sa préférence, au niveau des extensions, on fait au fur et à mesure que les besoins se présentent.
+Au sein de notre groupe, nous utilisons principalement deux outils de développement: PyCharm et VSCode. Chaque membre a sa préférence quant à l'outil à utiliser, donc nous travaillons avec les deux. En ce qui concerne les extensions, nous les ajoutons au fur et à mesure que les besoins se présentent et que nous découvrons de nouvelles fonctionnalités utiles. Nous essayons de nous tenir au courant des nouvelles extensions disponibles et de les intégrer à notre flux de travail si elles peuvent nous être utiles.
 
 ## Autres outils
 
@@ -37,4 +41,12 @@ pyCharm et VsCode selon les menbres du groupe, chacun à sa préférence, au niv
 
 # Qualité du code
 
-pour pyCharm nous utilisons PEP8 par défaut, pour VsCode, flake8.
+Au sein de notre groupe, nous sommes très attentifs à la qualité du code que nous produisons. Nous avons mis en place plusieurs mesures pour nous assurer que notre code est clair, lisible et facilement maintenable.
+
+En termes de conventions de codage, nous avons choisi de suivre les directives de PEP8 pour notre code Python. Nous utilisons PyCharm comme notre principal IDE pour Python, qui est livré avec PEP8 intégré. Cela nous aide à maintenir une cohérence dans le style de code tout au long de notre projet.
+
+Pour VSCode, nous utilisons l'outil de linting flake8, qui vérifie automatiquement notre code pour s'assurer qu'il est conforme à PEP8 et signale les erreurs de style qui pourraient compromettre la lisibilité de notre code.
+
+En plus de cela, nous avons également mis en place des outils pour nous aider à maintenir la qualité du code. Nous effectuons régulièrement des revues de code et nous nous assurons que chaque contribution de code est examinée avant d'être fusionnée dans notre branche principale. Nous nous efforçons d'écrire des commentaires clairs et explicatifs pour rendre notre code facile à comprendre pour les autres membres de l'équipe.
+
+Dans l'ensemble, nous sommes convaincus que ces mesures nous aident à produire un code de qualité et à maintenir une base de code solide et facilement maintenable
