@@ -12,7 +12,7 @@ Nous utilisons Git pour suivre le code et permettre une collaboration efficace e
 
 ## Git 
 
-_[Explication de la manière dont vous utilisez l'outil Git : Workflow, clients utilisés, bilan, ... A valider lors du cours de gestion de projet.]_
+On travaille de manière à créer une nouvelle branche à chaque fois que l'on se lance sur une nouvelle fonctionnalité, on garde une branche Main sur laquelle on merge toutes nos branches de fonctionnalités.
 
 ## Gestionnaire de tâches
 
@@ -28,13 +28,13 @@ Notre principal outil de communication est Discord, où nous avons créé un ser
 
 ## Outils de développement
 
-_[IDE, extensions, test, etc...]_
+pyCharm et VsCode selon les menbres du groupe, chacun à sa préférence, au niveau des extensions, on fait au fur et à mesure que les besoins se présentent.
 
 ## Autres outils
 
-_[Quels autres outils ont été utilisés?  Pourquoi?]_
+/
 
 
 # Qualité du code
 
-_[Explication des conventions de codage, description des outils de "linting" et de tout ce qui a été mis en place pour s'assurer de la qualité du code produit.]_
+pour pyCharm nous utilisons PEP8 par défaut, pour VsCode, flake8.
