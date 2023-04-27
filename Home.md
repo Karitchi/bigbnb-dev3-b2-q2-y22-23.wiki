@@ -1,4 +1,4 @@
-# Dev Web - Groupe [XX] - Projet [nom_projet]
+# Dev Web - Groupe [12] - Projet [big_bnb]
 
 ## Membres du groupe
 
