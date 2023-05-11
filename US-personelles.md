@@ -62,16 +62,16 @@ En terme de difficulté, le plus dur était de comprendre comment bien
 implémenter les endpoints de l'API, malgré pas mal de temps d'apprentissage
 (la prise en main du backend est plus compliquée que pour le frontend).
 
-## US perso étudiant 3 [nom étud. 3]
+## US perso étudiant 3 [Corentin KONINCKX]
 
 ### 1. Analyse de la US individuelle
 
-* [lien vers la description de la US](https://url_to_fill)
-* [lien vers le document excel de checklist sur Teams](https://url_to_fill)
+* [lien vers la description de la US](https://github.com/users/Karitchi/projects/4?pane=issue&itemId=21777099)
+* [lien vers le document excel de checklist sur Teams](https://ephec.sharepoint.com/:x:/r/sites/DEVIII-ProjetWeb2023-Etudiants-G12/Documents%20partages/G12%20-%20Hotels/vid%C3%A9os/[Workshop-US_Nicolas-Biermez.xlsx](https://ephec.sharepoint.com/:x:/r/sites/DEVIII-ProjetWeb2023-Etudiants-G12/Documents%20partages/G12%20-%20Hotels/vid%C3%A9os/Workshop-US_Nicolas-Biermez.xlsx?d=wa6b7977c4d724064ba8a53a93d82f183&csf=1&web=1&e=KRLoo8)?d=wa6b7977c4d724064ba8a53a93d82f183&csf=1&web=1&e=KRLoo8)
 
 ### 2. Présentation de la US individuelle
 
-* [lien vers la vidéo de présentation sur Teams](https://url_to_fill)
+* [lien vers la vidéo de présentation sur Teams](https://ephec.sharepoint.com/:v:/r/sites/DEVIII-ProjetWeb2023-Etudiants-G12/Documents%20partages/G12%20-%20Hotels/vid%C3%A9os/[US-Nicolas-Biermez.mp4](https://ephec.sharepoint.com/:v:/r/sites/DEVIII-ProjetWeb2023-Etudiants-G12/Documents%20partages/G12%20-%20Hotels/vid%C3%A9os/US-Nicolas-Biermez.mp4?csf=1&web=1&e=bCMGwe)?csf=1&web=1&e=bCMGwe)
 
 ### 3. Bilan
 
