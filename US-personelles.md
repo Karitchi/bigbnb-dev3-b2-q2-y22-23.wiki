@@ -1,10 +1,10 @@
 # Bilan des implémentations individuelles d'US
 
-## US perso étudiant 1 [nom étud. 1]
+## Modification hôtel [Koninckx Corentin]
 
 ### 1. Analyse de la US individuelle
 
-* [lien vers la description de la US](https://url_to_fill)
+* [lien vers la description de la US]( https://github.com/users/Karitchi/projects/4/views/1?pane=issue&itemId=21683146)
 * [lien vers le document excel de checklist sur Teams](https://url_to_fill)
 
 _[Pour rappel : L'étudiant a individuellement analysé et rédigé une User story intéressante (non triviale) qui nécessite du backend et du frontend (non liée à la gestion de compte/inscription/connexion) et le wiki indique clairement quelle est sa US. ]_
