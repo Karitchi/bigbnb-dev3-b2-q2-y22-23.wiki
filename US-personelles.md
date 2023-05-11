@@ -16,7 +16,7 @@ _[Pour rappel : L'étudiant a individuellement analysé et rédigé une User sto
 
 ### 2. Présentation de la US individuelle
 
-* [lien vers la vidéo de présentation sur Teams](https://url_to_fill)
+* [lien vers la vidéo de présentation sur Teams](https://ephec.sharepoint.com/:v:/r/sites/DEVIII-ProjetWeb2023-Etudiants-G12/Documents%20partages/G12%20-%20Hotels/vid%C3%A9os/[G12_Video-US_Corentin-KONINCKX_description-fonctionnalite.mp4](https://ephec.sharepoint.com/:v:/r/sites/DEVIII-ProjetWeb2023-Etudiants-G12/Documents%20partages/G12%20-%20Hotels/vid%C3%A9os/G12_Video-US_Corentin-KONINCKX_description-fonctionnalite.mp4?csf=1&web=1&e=MR1YHT)?csf=1&web=1&e=MR1YHT)
 
 [Pour chaque étudiant, le lien vers sa vidéo déposée sur Teams qui présente sa US personnelle. L'étudiant dépose sur Teams une vidéo de présentation de sa US personnelle et fourni le lien dans le wiki. Ce peut être une vidéo très simple, enregistrée comme une réunion Teams par exemple. La vidéo ne doit pas dépasser 10 min.
 
@@ -34,6 +34,12 @@ Cette vidéo doit contenir :
 ### 3. Bilan
 
 _[Bilan sur ce qui a été réalisé : qualité de la réalisation, difficultés rencontrées,... ]_
+
+Lors de la réalisation du formulaire de modification pour un site similaire à Airbnb, j'ai été confronté à certains défis, notamment pour comprendre la relation entre le front-end et le back-end. Cependant, la structure organisée des dossiers et fichiers dans Django m'a grandement aidé à m'adapter et à mieux appréhender cette relation.
+
+En ce qui concerne la qualité de réalisation, j'ai veillé à suivre les bonnes pratiques de développement et à maintenir un code propre et bien structuré. J'ai mis l'accent sur l'organisation des différentes parties du formulaire, la validation des données entrées par l'hôtelier, ainsi que la gestion des erreurs et des messages de retour pertinents.
+
+Cependant, j'ai rencontré des difficultés lors de la manipulation des requêtes HTTP. Comprendre le fonctionnement des requêtes GET, PUT (PATCH par la suite), et les différentes méthodes disponibles a été un véritable défi pour moi. J'ai dû investir du temps et des efforts supplémentaires pour maîtriser cet aspect, mais cela m'a permis d'acquérir de nouvelles compétences et de renforcer mes connaissances en développement web.
 
 ## US perso étudiant 2 [Maes Simon]
 
