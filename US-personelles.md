@@ -1,3 +1,5 @@
+##*Si les liens ne fonctionnent pas, ils se trouvent dans le temps du projet onglet vidéo ! (excel / vidéo)
+
 # Bilan des implémentations individuelles d'US
 
 ## Modification hôtel [Koninckx Corentin]
