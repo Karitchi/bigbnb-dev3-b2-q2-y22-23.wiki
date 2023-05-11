@@ -44,7 +44,7 @@ _[Bilan sur ce qui a été réalisé : qualité de la réalisation, difficultés
 
 ### 2. Présentation de la US individuelle
 
-* [lien vers la vidéo de présentation sur Teams](https://url_to_fill)
+* [lien vers la vidéo de présentation sur Teams](https://ephec.sharepoint.com/:v:/r/sites/DEVIII-ProjetWeb2023-Etudiants-G12/Documents%20partages/G12%20-%20Hotels/vid%C3%A9os/G12-US_Simon-MAES_liste_hotels_r%C3%A9servations%5BINCOMPLET%20-%20Test%5D.mp4?csf=1&web=1&e=R1YfGT)
 
 ### 3. Bilan
 Je pense avoir implémenté suffisamment de fonctionnalités pour cette US, dans
