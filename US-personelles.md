@@ -62,7 +62,7 @@ En terme de difficulté, le plus dur était de comprendre comment bien
 implémenter les endpoints de l'API, malgré pas mal de temps d'apprentissage
 (la prise en main du backend est plus compliquée que pour le frontend).
 
-## US perso étudiant 3 [Corentin KONINCKX]
+## US perso étudiant 3 [Nicolas BIERMEZ]
 
 ### 1. Analyse de la US individuelle
 
