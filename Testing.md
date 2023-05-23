@@ -14,6 +14,47 @@
 - si cela est relevant, l'étudiant qui a mis en place le système permettant d'effectuer les tests.
 ]
 
+### Nombre de tests : 24 (*parfois composés d'autres petits tests*)
+
+### Méthodologie des valeurs d'inputs :
+Pour tous les tests unitaires de l'API, les mêmes utilisateurs étaient utilisés pour les méthodes **GET**,
+**PATCH** et **DELETE**. Pour la méthode **POST**, des informations étaient générées aléatoirement.
+
+### Tableau input output :
+Une base de données de tests étaient utilisées pour les tests avec des entrées de chaque entité.
+[Via la méthode ``setUp()`` appelée à chaque lancement des tests](https://github.com/Karitchi/big_b_n_b/blob/89b29248f6fded595fa124f5e1c51754f92250f3/back/big_b_n_b/tests_utils.py#L43-L81) :
+
+- [Ville](https://github.com/Karitchi/big_b_n_b/blob/89b29248f6fded595fa124f5e1c51754f92250f3/back/big_b_n_b/tests_utils.py#L46)
+- [Utilisateur Hôtelier](https://github.com/Karitchi/big_b_n_b/blob/89b29248f6fded595fa124f5e1c51754f92250f3/back/big_b_n_b/tests_utils.py#L47-L52)
+- [Hôtelier](https://github.com/Karitchi/big_b_n_b/blob/89b29248f6fded595fa124f5e1c51754f92250f3/back/big_b_n_b/tests_utils.py#L53)
+- [Utilisateur Client](https://github.com/Karitchi/big_b_n_b/blob/89b29248f6fded595fa124f5e1c51754f92250f3/back/big_b_n_b/tests_utils.py#L55-L60)
+- [Client](https://github.com/Karitchi/big_b_n_b/blob/89b29248f6fded595fa124f5e1c51754f92250f3/back/big_b_n_b/tests_utils.py#L61)
+- [Hôtel](https://github.com/Karitchi/big_b_n_b/blob/89b29248f6fded595fa124f5e1c51754f92250f3/back/big_b_n_b/tests_utils.py#L63-L70)
+- [Booking](https://github.com/Karitchi/big_b_n_b/blob/89b29248f6fded595fa124f5e1c51754f92250f3/back/big_b_n_b/tests_utils.py#L72-L81)
+
+Lors des méthodes **POST**, des données étaient générées, mais parfois certaines données dépendent d'autres (*un
+hôtel est appartenu par un hôtelier*) dans ces cas, les données précédemment insérées via la méthode ``setUp()``
+sont utilisées.
+- [Ville via `get_new_city_json()`](https://github.com/Karitchi/big_b_n_b/blob/89b29248f6fded595fa124f5e1c51754f92250f3/back/big_b_n_b/tests_utils.py#L111-L117)
+- [Booking via `get_new_booking_json()`](https://github.com/Karitchi/big_b_n_b/blob/89b29248f6fded595fa124f5e1c51754f92250f3/back/big_b_n_b/tests_utils.py#L83-L93)
+- [Hôtel via `get_new_hotel_json()`](https://github.com/Karitchi/big_b_n_b/blob/89b29248f6fded595fa124f5e1c51754f92250f3/back/big_b_n_b/tests_utils.py#L128-L136)
+- 
+
+
+### Code coverage : 
+Les tests unitaires ont été faits côté backend, le frontend sera testé via les tests end-to-end.
+- [Code Coverage *big\_bnb-booking-city*](https://ephec.sharepoint.com/:i:/r/sites/DEVIII-ProjetWeb2023-Etudiants-G12/Documents%20partages/G12%20-%20Hotels/Images/Code%20Coverage/projet-booking-city.png?csf=1&web=1&e=CbJyxi)
+- [Code Coverage *client-hotel-hotel\_owner*](https://ephec.sharepoint.com/:i:/r/sites/DEVIII-ProjetWeb2023-Etudiants-G12/Documents%20partages/G12%20-%20Hotels/Images/Code%20Coverage/client-hotel-hotel_owner.png?csf=1&web=1&e=VI2xa2)
+- [Code Coverage *user*](https://ephec.sharepoint.com/:i:/r/sites/DEVIII-ProjetWeb2023-Etudiants-G12/Documents%20partages/G12%20-%20Hotels/Images/Code%20Coverage/user.png?csf=1&web=1&e=eMak6V)
+
+### Liens vers le code des tests :
+Chaque entité du backend a été testée séparément (*ayant des endpoints et utilisations différentes*).
+- [Fichier Utilitaire aux Tests](https://github.com/Karitchi/big_b_n_b/blob/dev/back/big_b_n_b/tests_utils.py)
+- [Tests Booking](https://github.com/Karitchi/big_b_n_b/blob/dev/back/booking/tests.py)
+- [Tests City](https://github.com/Karitchi/big_b_n_b/blob/dev/back/booking/tests.py)
+- [Tests Client](https://github.com/Karitchi/big_b_n_b/blob/dev/back/client/tests.py)
+- [Tests Hotel](https://github.com/Karitchi/big_b_n_b/blob/dev/back/hotel/tests.py)
+- [Tests Hôtelier](https://github.com/Karitchi/big_b_n_b/blob/dev/back/hotel_owner/tests.py)
 ## Tests d'intégration : Bilan 
 
 [Idem]
@@ -29,7 +70,7 @@
 
 # Tests individuels
 
-## Etudiant 1
+## Etudiant 1 (MAES Simon)
 
 _[Bilan personnel de la réalisation des tests, ce que l'étudiant a testé.]_
 
