@@ -7,7 +7,7 @@
 ### 1. Analyse de la US individuelle
 
 * [lien vers la description de la US]( https://github.com/users/Karitchi/projects/4/views/1?pane=issue&itemId=21683146)
-* [lien vers le document excel de checklist sur Teams](https://ephec.sharepoint.com/:x:/r/sites/DEVIII-ProjetWeb2023-Etudiants-G12/_layouts/15/Doc.aspx?sourcedoc=%7BD3418880-689A-4C5C-B5E6-44B5413BC886%7D&file=G12_2T-Web-2023_Suivi-coaching_Grille-evaluation.xlsx&action=default&mobileredirect=true)
+* [lien vers le document excel de checklist sur Teams](https://ephec.sharepoint.com/:x:/r/sites/DEVIII-ProjetWeb2023-Etudiants-G12/Documents%20partages/G12%20-%20Hotels/vid%C3%A9os/[GX_Validation-USXX_Corentin-KONINCKX_description-fonctionnalite.xlsx](https://ephec.sharepoint.com/:x:/r/sites/DEVIII-ProjetWeb2023-Etudiants-G12/Documents%20partages/G12%20-%20Hotels/vid%C3%A9os/GX_Validation-USXX_Corentin-KONINCKX_description-fonctionnalite.xlsx?d=w6c117e77f6a84e32b9f53b3aca8e6ca5&csf=1&web=1&e=tBrmpz)?d=w6c117e77f6a84e32b9f53b3aca8e6ca5&csf=1&web=1&e=tBrmpz)
 
 _[Pour rappel : L'étudiant a individuellement analysé et rédigé une User story intéressante (non triviale) qui nécessite du backend et du frontend (non liée à la gestion de compte/inscription/connexion) et le wiki indique clairement quelle est sa US. ]_
 
@@ -18,7 +18,7 @@ _[Pour rappel : L'étudiant a individuellement analysé et rédigé une User sto
 
 ### 2. Présentation de la US individuelle
 
-* [lien vers la vidéo de présentation sur Teams](https://ephec.sharepoint.com/:v:/r/sites/DEVIII-ProjetWeb2023-Etudiants-G12/Documents%20partages/G12%20-%20Hotels/vid%C3%A9os/[G12_Video-US_Corentin-KONINCKX_description-fonctionnalite.mp4](https://ephec.sharepoint.com/:v:/r/sites/DEVIII-ProjetWeb2023-Etudiants-G12/Documents%20partages/G12%20-%20Hotels/vid%C3%A9os/G12_Video-US_Corentin-KONINCKX_description-fonctionnalite.mp4?csf=1&web=1&e=MR1YHT)?csf=1&web=1&e=MR1YHT)
+* [lien vers la vidéo de présentation sur Teams](https://ephec.sharepoint.com/:v:/r/sites/DEVIII-ProjetWeb2023-Etudiants-G12/Documents%20partages/G12%20-%20Hotels/vid%C3%A9os/[G12_Video-US_Corentin-KONINCKX_description-fonctionnalite.mp4](https://ephec.sharepoint.com/:v:/r/sites/DEVIII-ProjetWeb2023-Etudiants-G12/Documents%20partages/G12%20-%20Hotels/vid%C3%A9os/G12_Video-US_Corentin-KONINCKX_description-fonctionnalite.mp4?csf=1&web=1&e=MtZ2fS)?csf=1&web=1&e=MtZ2fS)
 
 [Pour chaque étudiant, le lien vers sa vidéo déposée sur Teams qui présente sa US personnelle. L'étudiant dépose sur Teams une vidéo de présentation de sa US personnelle et fourni le lien dans le wiki. Ce peut être une vidéo très simple, enregistrée comme une réunion Teams par exemple. La vidéo ne doit pas dépasser 10 min.
 
