@@ -81,7 +81,7 @@ La fonctionnalité n'est pas forcément complète dans le sens ou les utilisateu
 Les tests permettant d'être certain de la validité de la réservation et la sécurisation de cette us m'ont aussi permis de comprendre comment cela fonctionnait.
 
 
-## US perso étudiant 4 [nom étud. 4]
+## Filtre Résultat hotel  [Maxime Renguet]
 
 ### 1. Analyse de la US individuelle
 
