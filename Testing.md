@@ -64,6 +64,8 @@ Chaque entité du backend a été testée séparément (*ayant des endpoints et 
 
 ## Tests end-to-end : Bilan
 
+https://github.com/Karitchi/big_b_n_b/tree/dev/front/tests/e2e
+
 ## Bilan général des tests
 
 [Analyse de la qualité de la validation du projet]
@@ -81,7 +83,8 @@ _[Lien vers le code de test produit par l'étudiant]_
 
 _[Nombre de tests réalisés, avec des Tableaux de valeurs input/output utilisés pour comprendre la philosophie des tests]_
 
-## Etudiant 2
+## Etudiant 2 (KONINCKX Corentin)
+https://github.com/Karitchi/big_b_n_b/blob/dev/front/tests/e2e/specs/modification.spec.js
 
 ## Etudiant 3
 
