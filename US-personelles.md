@@ -85,13 +85,13 @@ Les tests permettant d'être certain de la validité de la réservation et la s�
 
 ### 1. Analyse de la US individuelle
 
-* [lien vers la description de la US](https://url_to_fill)
-* [lien vers le document excel de checklist sur Teams](https://url_to_fill)
+* [lien vers la description de la US](https://github.com/Karitchi/big_b_n_b/issues/1)
+* [lien vers le document excel de checklist sur Teams](https://ephec.sharepoint.com/:x:/r/sites/DEVIII-ProjetWeb2023-Etudiants/Documents%20partages/General/workshops/Description%20d%27une%20User%20Story/D%C3%A9p%C3%B4t%20des%20US%20avant%20la%20fin%20du%20workshop/[Workshop-US_Maxime_Renguet.xlsx](https://ephec.sharepoint.com/:x:/r/sites/DEVIII-ProjetWeb2023-Etudiants/Documents%20partages/General/workshops/Description%20d%27une%20User%20Story/D%C3%A9p%C3%B4t%20des%20US%20avant%20la%20fin%20du%20workshop/Workshop-US_Maxime_Renguet.xlsx?d=waf80eec860f44de08cee604a890c6189&csf=1&web=1&e=Gs86II)?d=waf80eec860f44de08cee604a890c6189&csf=1&web=1&e=Gs86II)
 
 ### 2. Présentation de la US individuelle
 
-* [lien vers la vidéo de présentation sur Teams](https://url_to_fill)
+* [lien vers la vidéo de présentation sur Teams](https://ephec.sharepoint.com/:v:/r/sites/DEVIII-ProjetWeb2023-Etudiants-G12/Documents%20partages/G12%20-%20Hotels/vid%C3%A9os/[G12-Video-US_Maxime_Renguet_filtre_resulat.mkv](https://ephec.sharepoint.com/:v:/r/sites/DEVIII-ProjetWeb2023-Etudiants-G12/Documents%20partages/G12%20-%20Hotels/vid%C3%A9os/G12-Video-US_Maxime_Renguet_filtre_resulat.mkv?csf=1&web=1&e=0Un85J)?csf=1&web=1&e=0Un85J)
 
 ### 3. Bilan
-
+Pour ma part la réalisation consistait à faire un filtre qui permetrait de n'afficher que les résultant correspondant aux critères de recherche de l'utilisateur. Avant de commencer, la difficulté se situait pour moi au niveau du backend, mais finalement avec l'ORM cela a été plutot facile. En réalité la difficulté a été pour moi du coté frontend car j'ai voulu présenté la possibilité de filtré la plus ergonomique possible mais je n'ai pas vraiment réussi à trouver ce que je rechais réelement dans le temps qui m'y était consacré. Finalement j'ai trouvé l'approche API très intéressante et m'a donné envie d'approfondir un peu plus la question.
 
