@@ -29,7 +29,7 @@ Le projet consiste à développer un site web de réservation d'hôtels destiné
 
 * [Gestionnaire de tâches](https://github.com/users/Karitchi/projects/4)
 * [Gestionnaire de temps](clockify)
-* [Fichier de suivi](https://url_to_fill)
+* [Fichier de suivi](https://ephec.sharepoint.com/:x:/r/sites/DEVIII-ProjetWeb2023-Etudiants-G12/Documents%20partages/G12%20-%20Hotels/G12_2T-Web-2023_Suivi-coaching_Grille-evaluation.xlsx?d=wd3418880689a4c5cb5e644b5413bc886&csf=1&web=1&e=mTeQt9)
 * [Documentation de l'API](https://app.swaggerhub.com/apis/MachiganMC/big_bnb/0.0.1#/)
 * [Vidéo de présentation du projet final](https://url_to_fill)
 * ...
