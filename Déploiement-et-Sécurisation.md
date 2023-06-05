@@ -182,7 +182,7 @@ Il est important de souligner que les contraintes légales peuvent varier en fon
 
 [Explication de ce qui a été mis en place pour respecter le cadre légal dans le cadre de ce projet]
 
-https://media.giphy.com/media/Az1CJ2MEjmsp2/giphy.gif
+![Alt Text](https://media.giphy.com/media/Az1CJ2MEjmsp2/giphy.gif)
 
 ## Bilan de la sécurisation
 
