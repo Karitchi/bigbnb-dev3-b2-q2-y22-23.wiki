@@ -137,6 +137,16 @@ Voici quelques contre-mesures possibles pour chaque menace identifiée :
 
 [Au quotidien, comment s'assurer que l'application n'est pas compromise?  Où trouver des informations (logs, monitoring, ...) Qui s'occuperait potentiellement de la surveillance et de la maintenance? ]
 
+Au quotidien, pour s'assurer que l'application n'est pas compromise, il est essentiel de mettre en place un processus de surveillance et de maintenance efficace. Les membres de l'équipe seront responsables de cette tâche et pourront s'appuyer sur différentes sources d'informations, notamment :
+
+1. Logs :
+   - Les logs de l'application seront disponibles dans les conteneurs Docker correspondants, dans les dossiers spécifiques tels que "/home/user/data/nom_du_conteneur". Ces logs fourniront des informations précieuses sur l'activité de l'application, les erreurs éventuelles et les tentatives d'accès non autorisé.
+   - Les logs système et d'accès peuvent également être consultés sur les plateformes utilisées, telles que Cloudflare et Google Cloud Platform. Ces logs permettront de détecter des activités suspectes au niveau du réseau et de l'infrastructure.
+
+2. Monitoring :
+   - La mise en place d'un système de monitoring permettra de surveiller en temps réel les performances de l'application, les ressources système, la disponibilité et d'autres métriques clés. Des outils tels que Prometheus, Grafana ou Datadog peuvent être utilisés pour collecter et visualiser ces données.
+   - Les métriques du serveur, des conteneurs Docker et de la base de données MariaDB devront être surveillées afin de détecter les éventuelles anomalies ou les pics d'utilisation.
+
 ## Validation de la sécurité
 
 [Avez-vous utilisé des outils de vérification de la sécurité de votre application?  Ou avez-vous demandé ou effectué un "pentest" de votre application, par ex. avec un autre groupe? ] 
