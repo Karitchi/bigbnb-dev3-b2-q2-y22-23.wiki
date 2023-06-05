@@ -3,6 +3,20 @@
 
 [Présentation et justification du serveur choisi : configuration matérielle, prix, garanties fournies par le fournisseur, ...]
 
+1. Configuration matérielle :
+La plateforme GCP offre une grande flexibilité en termes de configuration matérielle des VM. Nous avons pu sélectionner une configuration adaptée à nos besoins, en ajustant les ressources (CPU, mémoire) pour garantir de bonnes performances de notre application web. De plus, GCP dispose d'une infrastructure robuste et fiable, ce qui assure une disponibilité élevée de notre site.
+
+2. Prix compétitif :
+Google Cloud Platform propose une tarification compétitive et transparente pour l'hébergement de nos VM. Nous avons pu choisir parmi différentes options de tarification et bénéficier d'un modèle de paiement à l'usage, ce qui nous permet de maîtriser nos coûts en fonction de la demande de notre site web.
+
+3. Garanties fournies par le fournisseur :
+En choisissant GCP, nous bénéficions de la réputation et de l'expertise d'un fournisseur de services cloud de premier plan. Google Cloud Platform garantit une disponibilité élevée de ses services, avec des SLA (Service Level Agreements) bien définis. Cela nous assure une disponibilité et une fiabilité optimales de notre application web, minimisant les risques de temps d'arrêt non planifiés.
+
+4. Écosystème et outils complémentaires :
+En optant pour GCP, nous avons accès à un écosystème riche d'outils et de services complémentaires. Cela nous permet de tirer parti des fonctionnalités avancées de la plateforme, tels que les services de base de données managés, les services de surveillance et de logging, ainsi que des options de mise à l'échelle automatique pour nos ressources.
+
+En conclusion, nous avons choisi d'héberger notre site web sur une machine virtuelle sur la plateforme Google Cloud Platform en raison de sa configuration matérielle flexible, de son prix compétitif, des garanties fournies par le fournisseur et de l'écosystème d'outils complémentaires disponibles. Cette décision nous permet de bénéficier d'une infrastructure solide, d'une disponibilité élevée et d'une maîtrise des coûts, tout en profitant des avantages d'un fournisseur cloud de premier plan.
+
 ## Technique de déploiement
 
 [Schéma + explication de la méthodologie de déploiement du code sur le serveur.  Quand le code est-il déployé/mis à jour?  Quelles sont les étapes?  Les outils utilisés?  Avez-vous mis de l'automatisation en place? ]
