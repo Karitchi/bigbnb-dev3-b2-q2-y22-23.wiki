@@ -21,6 +21,27 @@ En conclusion, nous avons choisi d'héberger notre site web sur une machine virt
 
 [Schéma + explication de la méthodologie de déploiement du code sur le serveur.  Quand le code est-il déployé/mis à jour?  Quelles sont les étapes?  Les outils utilisés?  Avez-vous mis de l'automatisation en place? ]
 
+Nous avons mis en place une méthodologie de déploiement du code sur notre serveur en suivant les étapes suivantes :
+
+1. Clonage du référentiel GitHub :
+Tout d'abord, nous clonons le référentiel GitHub contenant notre code source sur notre serveur. Cela nous permet d'obtenir la dernière version de notre application web.
+
+2. Organisation des dossiers :
+Une fois le référentiel cloné, nous organisons les dossiers en déplaçant les dossiers "front" et "back" à l'intérieur du dossier "data" situé dans "/home/user/data". Cette structure de dossiers est spécifique à notre configuration et permet de séparer les différents composants de notre application.
+
+3. Déploiement des conteneurs Docker avec Docker Compose et Portainer :
+Nous utilisons Docker Compose pour orchestrer le déploiement de nos conteneurs Docker. Nous avons créé un fichier de configuration Docker Compose qui décrit les services nécessaires à notre application, tels que le service Node.js, le service Python, le service MariaDB et le service Nginx Proxy Manager. Chaque conteneur est configuré avec des bind mounts appropriés, liant les répertoires du conteneur aux dossiers correspondants sur notre serveur. Nous utilisons également Portainer, une interface de gestion Docker, pour faciliter le déploiement et la gestion des conteneurs.
+
+4. Adaptation du code :
+Une fois les conteneurs déployés, nous effectuons les modifications nécessaires dans le code pour l'adapter à notre serveur. Cela peut inclure des configurations spécifiques au déploiement, telles que la configuration des bases de données ou des connexions réseau.
+
+Le déploiement ou la mise à jour du code sur notre serveur se produit lorsque nous effectuons les étapes ci-dessus. Lorsque nous avons des modifications à apporter à notre application, nous clonons le référentiel, organisons les dossiers, redéployons les conteneurs Docker et adaptons le code si nécessaire.
+
+Nous n'avons pas encore mis en place l'automatisation du processus de déploiement, mais nous avons envisagé d'utiliser des outils tels que des scripts shell ou des outils de déploiement continus tels que Jenkins ou GitLab CI/CD. Ces outils offrent la possibilité de déclencher automatiquement le processus de déploiement dès qu'un nouveau commit est effectué dans le référentiel ou lorsqu'une fusion est réalisée dans une branche spécifique. Cette approche automatisée simplifie et accélère le processus de déploiement, réduisant ainsi les erreurs potentielles et améliorant l'efficacité de notre flux de travail de développement.
+
+En mettant en place cette automatisation, nous pourrions bénéficier d'une intégration continue et d'un déploiement continu (CI/CD), ce qui permettrait de déployer rapidement les nouvelles fonctionnalités et correctifs tout en garantissant la stabilité de notre application. Ces outils de déploiement continu fournissent également des fonctionnalités avancées telles que des tests automatisés, des environnements d'intégration et de pré-production, ainsi que des mécanismes de rollback en cas de problème lors du déploiement.
+
+En envisageant d'implémenter l'automatisation du processus de déploiement à l'avenir, nous nous assurerions une gestion plus efficace des mises à jour du code sur notre serveur et une meilleure collaboration entre les membres de l'équipe de développement.
 # Sécurisation 
 ## Analyse de la sécurité
 
