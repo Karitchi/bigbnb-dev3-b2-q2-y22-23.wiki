@@ -116,6 +116,23 @@ En général, les attaques de vol de données, les attaques d'accès non autoris
 
 [Pour chaque menace identifiée plus haut, quelle(s) contre-mesure(s) pourrait-on mettre en place?  Indiquez si vous l'avez implémentée ou non, et si oui : comment?  Décrivez brièvement les configurations mises en place.]
 
+Voici quelques contre-mesures possibles pour chaque menace identifiée :
+
+1. Menace : Vol de données
+   - Contre-mesure : Chiffrer les données sensibles en transit et au repos, en utilisant des protocoles de chiffrement tels que HTTPS, SSL/TLS et le chiffrement de la base de données.
+   - Contre-mesure : Mettre en place des contrôles d'accès stricts pour limiter l'accès aux données sensibles uniquement aux utilisateurs autorisés.
+   - Contre-mesure : Effectuer des sauvegardes régulières des données et stocker les sauvegardes dans des emplacements sécurisés.
+
+2. Menace : Accès non autorisé
+   - Contre-mesure : Mettre en place un système d'authentification robuste, tel qu'une combinaison de mots de passe forts, d'authentification à deux facteurs et de mesures de protection contre les attaques par force brute.
+   - Contre-mesure : Utiliser des pare-feux et des listes de contrôle d'accès pour limiter l'accès au serveur et aux services seulement aux adresses IP autorisées.
+   - Contre-mesure : Effectuer des audits de sécurité réguliers pour identifier les vulnérabilités potentielles et les corriger rapidement.
+
+3. Menace : Attaque DDoS
+   - Contre-mesure : Utiliser un service de protection contre les DDoS pour filtrer le trafic malveillant et atténuer les attaques.
+   - Contre-mesure : Configurer des seuils de trafic et des limites de bande passante pour détecter et bloquer les connexions suspectes.
+   - Contre-mesure : Mettre en place une architecture de serveur évolutive pour distribuer la charge lors d'une attaque DDoS.
+
 ### Suivi de la sécurisation
 
 [Au quotidien, comment s'assurer que l'application n'est pas compromise?  Où trouver des informations (logs, monitoring, ...) Qui s'occuperait potentiellement de la surveillance et de la maintenance? ]
