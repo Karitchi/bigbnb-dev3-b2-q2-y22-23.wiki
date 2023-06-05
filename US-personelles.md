@@ -73,9 +73,11 @@ implémenter les endpoints de l'API, malgré pas mal de temps d'apprentissage
 
 ### 2. Présentation de la US individuelle
 
-* [lien vers la vidéo de présentation sur Teams](https://ephec.sharepoint.com/:v:/r/sites/DEVIII-ProjetWeb2023-Etudiants-G12/Documents%20partages/G12%20-%20Hotels/vid%C3%A9os/[US-Nicolas-Biermez.mp4](https://ephec.sharepoint.com/:v:/r/sites/DEVIII-ProjetWeb2023-Etudiants-G12/Documents%20partages/G12%20-%20Hotels/vid%C3%A9os/US-Nicolas-Biermez.mp4?csf=1&web=1&e=bCMGwe)?csf=1&web=1&e=bCMGwe)
+* [lien vers la vidéo de présentation sur Teams](https://ephec.sharepoint.com/:v:/r/sites/DEVIII-ProjetWeb2023-Etudiants-G12/Documents%20partages/G12%20-%20Hotels/vid%C3%A9os/G12_Vid%C3%A9o_us_Nicolas_Biermez_commentaires.mp4?csf=1&web=1&e=PRE2vV)
 
 ### 3. Bilan
+
+
 
 ## US perso étudiant 4 [nom étud. 4]
 
