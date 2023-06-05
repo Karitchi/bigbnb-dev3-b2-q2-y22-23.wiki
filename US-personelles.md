@@ -69,7 +69,7 @@ implémenter les endpoints de l'API, malgré pas mal de temps d'apprentissage
 ### 1. Analyse de la US individuelle
 
 * [lien vers la description de la US](https://github.com/users/Karitchi/projects/4/views/1?pane=issue&itemId=28932667)
-* [lien vers le document excel de checklist sur Teams](https://ephec.sharepoint.com/:x:/r/sites/DEVIII-ProjetWeb2023-Etudiants-G12/Documents%20partages/G12%20-%20Hotels/vid%C3%A9os/[Workshop-US_Nicolas-Biermez.xlsx](https://ephec.sharepoint.com/:x:/r/sites/DEVIII-ProjetWeb2023-Etudiants-G12/Documents%20partages/G12%20-%20Hotels/vid%C3%A9os/Workshop-US_Nicolas-Biermez.xlsx?d=wa6b7977c4d724064ba8a53a93d82f183&csf=1&web=1&e=KRLoo8)?d=wa6b7977c4d724064ba8a53a93d82f183&csf=1&web=1&e=KRLoo8)
+* [lien vers le document excel de checklist sur Teams](https://ephec.sharepoint.com/:x:/r/sites/DEVIII-ProjetWeb2023-Etudiants-G12/Documents%20partages/G12%20-%20Hotels/vid%C3%A9os/[Workshop-US_Nicolas-Biermez-V2.xlsx](https://ephec.sharepoint.com/:x:/r/sites/DEVIII-ProjetWeb2023-Etudiants-G12/Documents%20partages/G12%20-%20Hotels/vid%C3%A9os/Workshop-US_Nicolas-Biermez-V2.xlsx?d=w67cd288bb72f4ac3b7b6562397d79497&csf=1&web=1&e=TVyiX2)?d=w67cd288bb72f4ac3b7b6562397d79497&csf=1&web=1&e=TVyiX2)
 
 ### 2. Présentation de la US individuelle
 
