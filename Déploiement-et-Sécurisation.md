@@ -164,6 +164,19 @@ La sécurité de notre application est une priorité pour nous, et nous continue
 ### Contraintes légales
 
 [Présentation des contraintes légales s'appliquant à votre application]
+En tant que site web permettant la réservation d'hôtels, notre application est soumise à certaines contraintes légales afin de garantir la protection des utilisateurs et la conformité aux réglementations en vigueur. Voici les principales contraintes légales qui s'appliquent à notre application :
+
+1. Protection des données personnelles : Nous devons respecter les lois sur la protection des données personnelles, telles que le Règlement Général sur la Protection des Données (RGPD) en Europe ou des lois similaires dans d'autres juridictions. Cela implique la collecte, le stockage et le traitement appropriés des informations personnelles des utilisateurs, ainsi que la mise en place de mesures de sécurité pour prévenir les violations de données.
+
+2. Sécurité des paiements : Étant donné que notre application permet les réservations et les paiements en ligne, nous devons nous conformer aux normes de sécurité des paiements, telles que le standard PCI DSS (Payment Card Industry Data Security Standard). Cela garantit la protection des données sensibles liées aux transactions financières des utilisateurs.
+
+3. Droit de la consommation : En tant que plateforme de réservation d'hôtels, nous devons respecter les lois sur la protection des consommateurs. Cela peut inclure des dispositions concernant l'information précontractuelle, le droit de rétractation, les pratiques commerciales déloyales, et la résolution des litiges.
+
+4. Propriété intellectuelle : Nous devons nous assurer de respecter les droits de propriété intellectuelle, tels que les droits d'auteur et les marques déposées, en évitant la violation de ces droits dans le contenu et les informations affichées sur notre site web.
+
+5. Législation sur le tourisme : Selon la juridiction dans laquelle nous opérons, il peut y avoir des réglementations spécifiques liées à l'activité touristique et à la réservation d'hôtels. Nous devons nous conformer à ces lois et réglementations, par exemple en ce qui concerne les licences ou les taxes touristiques.
+
+Il est important de souligner que les contraintes légales peuvent varier en fonction du pays ou de la région dans laquelle notre application est utilisée. Par conséquent, nous devons rester vigilants et nous tenir informés des évolutions légales pertinentes pour notre activité, afin de maintenir la conformité et d'assurer la confiance des utilisateurs dans notre application.
 
 ### Mise en oeuvre de ces contraintes
 
