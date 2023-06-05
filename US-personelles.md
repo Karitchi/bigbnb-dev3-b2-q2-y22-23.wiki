@@ -7,7 +7,7 @@
 ### 1. Analyse de la US individuelle
 
 * [lien vers la description de la US]( https://github.com/users/Karitchi/projects/4/views/1?pane=issue&itemId=21683146)
-* [lien vers le document excel de checklist sur Teams](https://ephec.sharepoint.com/:x:/r/sites/DEVIII-ProjetWeb2023-Etudiants-G12/Documents%20partages/G12%20-%20Hotels/vid%C3%A9os/[GX_Validation-USXX_Corentin-KONINCKX_description-fonctionnalite.xlsx](https://ephec.sharepoint.com/:x:/r/sites/DEVIII-ProjetWeb2023-Etudiants-G12/Documents%20partages/G12%20-%20Hotels/vid%C3%A9os/GX_Validation-USXX_Corentin-KONINCKX_description-fonctionnalite.xlsx?d=w6c117e77f6a84e32b9f53b3aca8e6ca5&csf=1&web=1&e=eCpqbn)?d=w6c117e77f6a84e32b9f53b3aca8e6ca5&csf=1&web=1&e=eCpqbn)
+* [lien vers le document excel de checklist sur Teams](https://ephec.sharepoint.com/:x:/r/sites/DEVIII-ProjetWeb2023-Etudiants-G12/_layouts/15/Doc.aspx?sourcedoc=%7BD3418880-689A-4C5C-B5E6-44B5413BC886%7D&file=G12_2T-Web-2023_Suivi-coaching_Grille-evaluation.xlsx&action=default&mobileredirect=true)
 
 _[Pour rappel : L'étudiant a individuellement analysé et rédigé une User story intéressante (non triviale) qui nécessite du backend et du frontend (non liée à la gestion de compte/inscription/connexion) et le wiki indique clairement quelle est sa US. ]_
 
