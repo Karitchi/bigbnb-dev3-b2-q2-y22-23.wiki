@@ -151,6 +151,14 @@ Au quotidien, pour s'assurer que l'application n'est pas compromise, il est esse
 
 [Avez-vous utilisé des outils de vérification de la sécurité de votre application?  Ou avez-vous demandé ou effectué un "pentest" de votre application, par ex. avec un autre groupe? ] 
 
+Non, jusqu'à présent, nous n'avons pas utilisé d'outils de vérification de la sécurité spécifiques pour notre application, ni effectué de pentest en collaboration avec un autre groupe. Cependant, nous reconnaissons l'importance de ces mesures pour garantir la sécurité de notre application.
+
+À l'avenir, nous envisageons sérieusement d'implémenter des outils de vérification de la sécurité, tels que des scanners de vulnérabilités automatisés, des outils d'analyse statique du code ou des outils de détection d'intrusion. Ces outils peuvent nous aider à identifier les faiblesses potentielles de notre application et à renforcer sa sécurité.
+
+De même, nous envisageons également de collaborer avec des groupes de sécurité ou des experts externes pour effectuer des tests de pénétration (pentests) de notre application. Les pentests peuvent révéler des vulnérabilités et des scénarios d'attaques réalistes, nous permettant ainsi de prendre des mesures préventives pour améliorer la sécurité de notre application.
+
+La sécurité de notre application est une priorité pour nous, et nous continuerons à explorer ces options pour renforcer davantage notre posture de sécurité.
+
 ## Cadre légal
 
 ### Contraintes légales
