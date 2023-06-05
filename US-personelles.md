@@ -76,7 +76,9 @@ implémenter les endpoints de l'API, malgré pas mal de temps d'apprentissage
 * [lien vers la vidéo de présentation sur Teams](https://ephec.sharepoint.com/:v:/r/sites/DEVIII-ProjetWeb2023-Etudiants-G12/Documents%20partages/G12%20-%20Hotels/vid%C3%A9os/G12_Vid%C3%A9o_us_Nicolas_Biermez_commentaires.mp4?csf=1&web=1&e=PRE2vV)
 
 ### 3. Bilan
-
+Je suis plutôt satisfait de l'implémentation de ma user story. Malgré des débuts difficile avec django et vue, je suis arrivé à comprendre le fonctionnement des deux technologie et à coder cette fonctionnalité de réservation d'hôtel.
+La fonctionnalité n'est pas forcément complète dans le sens ou les utilisateurs ne peuvent pas payer leur réservation avec une carte de banque, mais l'encart de réservation est tout de même fonctionnel et s'intègre bien avec le reste de la page.
+Les tests permettant d'être certain de la validité de la réservation et la sécurisation de cette us m'ont aussi permis de comprendre comment cela fonctionnait.
 
 
 ## US perso étudiant 4 [nom étud. 4]
