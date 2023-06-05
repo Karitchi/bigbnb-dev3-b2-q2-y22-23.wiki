@@ -52,6 +52,20 @@ En envisageant d'implémenter l'automatisation du processus de déploiement à l
 - la DB
 - et le serveur. ]
 
+
+Pour assurer la sécurité de notre application, il est essentiel de prendre des mesures pour protéger les éléments clés tels que le code, la base de données (DB) et le serveur. Chacun de ces éléments joue un rôle crucial dans la disponibilité, la confidentialité et l'intégrité de notre système. 
+
+1. Le code :
+Le code source de notre application doit être sécurisé pour éviter toute intrusion ou exploitation malveillante. Les éléments importants à sécuriser dans le code incluent les informations sensibles telles que les clés d'API, les mots de passe, les jetons d'authentification, et les algorithmes de chiffrement utilisés. En protégeant ces informations confidentielles, nous empêchons les attaquants d'accéder aux fonctionnalités sensibles de notre application et de compromettre la confidentialité des données.
+
+2. La base de données (DB) :
+La DB contient les données vitales de notre application, telles que les informations des utilisateurs, les transactions, les paramètres de configuration, etc. Il est essentiel de sécuriser la DB pour garantir la confidentialité et l'intégrité de ces données. Cela implique la mise en œuvre de mesures de sécurité telles que l'accès restreint aux utilisateurs autorisés, la gestion des privilèges, le chiffrement des données sensibles et la surveillance des activités suspectes. En protégeant notre DB, nous évitons les fuites de données, les modifications non autorisées et les attaques potentielles contre l'intégrité de notre système.
+
+3. Le serveur :
+Le serveur sur lequel notre application est hébergée est un autre élément clé à sécuriser. Cela inclut des mesures telles que la configuration sécurisée du serveur, la mise à jour régulière des logiciels et des correctifs de sécurité, la protection contre les attaques de déni de service (DDoS), l'utilisation de pare-feu, et la gestion appropriée des accès et des identifiants. La sécurisation du serveur garantit la disponibilité continue de notre application, protège contre les tentatives d'intrusion et les vulnérabilités connues, et réduit les risques liés aux attaques malveillantes.
+
+En sécurisant ces éléments importants - le code, la DB et le serveur - nous garantissons la disponibilité de notre application pour les utilisateurs, préservons la confidentialité des données sensibles, et maintenons l'intégrité de notre système. Il est important d'adopter une approche holistique de la sécurité, en mettant en place des pratiques de sécurité solides à chaque niveau de notre application pour minimiser les risques potentiels et protéger les intérêts de nos utilisateurs et de notre entreprise.
+
 ### Risques
 
 [Pour chaque élément, indiquez : 
@@ -60,6 +74,43 @@ En envisageant d'implémenter l'automatisation du processus de déploiement à l
   - et quel impact de l'attaque qui résulterait de cette menace.  
 
 Classez ces menaces en fonction du risque.]
+
+Voici une analyse des menaces potentielles pour chaque élément (le code, la DB et le serveur) en termes de probabilité et d'impact d'attaque :
+
+1. Le code :
+
+- Menaces potentielles :
+  - Injection de code : Les attaquants peuvent exploiter les vulnérabilités du code pour injecter du code malveillant et exécuter des actions non autorisées.
+  - Vol de code source : Les attaquants peuvent accéder au code source de l'application et le voler, compromettant ainsi la propriété intellectuelle et facilitant la création d'attaques ciblées.
+  - Vulnérabilités connues : Les attaquants peuvent exploiter les failles de sécurité connues dans le code pour compromettre l'application.
+
+- Probabilité : La probabilité de ces menaces dépend de la qualité du code, de la popularité de l'application, de la visibilité du code source, et des pratiques de développement sécurisé mises en place.
+
+- Impact de l'attaque : Les attaques sur le code peuvent entraîner des dysfonctionnements de l'application, des fuites de données sensibles, des perturbations du service, et potentiellement une compromission du système.
+
+2. La base de données (DB) :
+
+- Menaces potentielles :
+  - Accès non autorisé : Des attaquants peuvent tenter d'accéder à la DB en utilisant des identifiants volés, des techniques de force brute ou des failles de sécurité.
+  - Vol de données : Les attaquants peuvent extraire des données sensibles de la DB, y compris les informations des utilisateurs, les informations financières, etc.
+  - Altération des données : Les attaquants peuvent modifier ou supprimer des données de la DB, entraînant ainsi des incohérences et une perte d'intégrité des données.
+
+- Probabilité : La probabilité de ces menaces dépend de la qualité des mesures de sécurité mises en place, de la visibilité de la DB, de la valeur des données stockées et de la sophistication des attaquants potentiels.
+
+- Impact de l'attaque : Les attaques contre la DB peuvent entraîner des violations de la confidentialité des données, des pertes financières, des dommages à la réputation de l'entreprise et des conséquences légales.
+
+3. Le serveur :
+
+- Menaces potentielles :
+  - Attaques DDoS : Les attaquants peuvent tenter de submerger le serveur avec un trafic excessif, entraînant une indisponibilité temporaire ou prolongée de l'application.
+  - Intrusion sur le serveur : Des attaquants peuvent exploiter les vulnérabilités du serveur pour accéder aux ressources, exécuter des commandes malveillantes ou compromettre d'autres parties du système.
+  - Exploitation des failles de sécurité : Les attaquants peuvent exploiter les failles de sécurité connues dans les logiciels du serveur pour compromettre l'application et accéder aux données sensibles.
+
+- Probabilité : La probabilité de ces menaces dépend de la visibilité du serveur, des mesures de sécurité mises en place, de la popularité de l'application, et du niveau de sophistication des attaquants potentiels.
+
+- Impact de l'attaque : Les attaques contre le serveur peuvent entraîner une indisponibilité de l'application, des perturbations du service, des vols de données, des pertes financières, et des problèmes de confidentialité.
+
+En général, les attaques de vol de données, les attaques d'accès non autorisé et les attaques DDoS sont considérées comme des menaces à haut risque en raison de leur probabilité relativement élevée et de l'impact significatif qu'elles peuvent avoir sur la disponibilité, la confidentialité et l'intégrité du code, de la base de données et du serveur.
 
 ### Contre-mesures
 
