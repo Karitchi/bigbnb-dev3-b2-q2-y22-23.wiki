@@ -26,6 +26,8 @@ Nous utilisons actuellement l'onglet projet de GitHub comme gestionnaire de tâc
 
 Nous avons opté pour Clockify comme outil de gestion de temps, ce qui nous permet de suivre le temps passé sur chaque tâche et de planifier notre temps de manière plus efficace. Nous pouvons facilement voir combien de temps chaque membre du groupe a passé sur chaque tâche, ce qui nous permet de mieux répartir le travail à l'avenir et de mieux gérer notre temps. Nous sommes très satisfaits de l'efficacité de Clockify et de la manière dont il nous aide à mieux planifier notre temps.
 
+[Lien clockify](https://app.clockify.me/shared/647e307794f4c64acab4d407)
+
 ## Outils de communication et de partage
 
 Notre principal outil de communication est Discord, où nous avons créé un serveur pour le projet. Nous utilisons les canaux textuels pour discuter des problèmes rencontrés, des prochaines étapes et des ressources importantes. Nous organisons également une réunion hebdomadaire sur Discord pour discuter de l'avancement du projet et des problèmes éventuels ainsi que pour stocker les documents partagés tels que les diagrammes et les captures d'écran. En plus de cela, nous utilisons également Git pour le partage de code, où nous effectuons des push réguliers pour mettre à jour le code et pour fusionner les branches. L'utilisation de ces différents outils nous permet de travailler efficacement en équipe et de collaborer de manière fluide.
