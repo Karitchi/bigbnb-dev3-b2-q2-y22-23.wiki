@@ -32,6 +32,9 @@ Dans l'ensemble, nous avons réussi à mener à bien la plupart des phases du pr
 
 Dans l'ensemble, bien que toutes les phases n'aient pas été parfaitement menées à bien, nous avons fait de notre mieux pour les réaliser avec succès dans le cadre de ce projet. Nous avons acquis une expérience précieuse dans toutes les étapes du développement d'un site web complet, et cela nous a permis de mieux comprendre les défis et les exigences du développement web.
 
+
+## Le client est-il content?
+
 # Points forts du projet
 
 _[Eléments que vous souhaitez mettre en avant pour l'évaluation : réalisation particulièrement qualitative, dépassements, bonus originaux, ... ]_
