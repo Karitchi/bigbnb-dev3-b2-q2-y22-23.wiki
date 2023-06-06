@@ -41,6 +41,8 @@ Malgré le fait que toutes les fonctionnalités demandées n'aient pas été dé
 
 _[Eléments que vous souhaitez mettre en avant pour l'évaluation : réalisation particulièrement qualitative, dépassements, bonus originaux, ... ]_
 
+Les points forts de notre projet résident dans le design global du site, son dynamisme grâce à Vue.js et la qualité du code développé avec Django et Vue.js. Nous avons réussi à créer un design simple mais efficace qui offre une expérience visuelle agréable et réactive. L'utilisation de Vue.js a permis d'apporter du dynamisme dans les différentes pages, offrant une expérience utilisateur interactive. De plus, le code développé respecte les bonnes pratiques, garantissant ainsi sa qualité et sa maintenabilité. Nous sommes fiers d'avoir pu mettre en place un projet qui combine ces aspects pour offrir un site fonctionnel et esthétique.
+
 ## Global 
 
 ## Biermez Nicolas
