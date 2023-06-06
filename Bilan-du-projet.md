@@ -43,7 +43,7 @@ _[Eléments que vous souhaitez mettre en avant pour l'évaluation : réalisation
 
 Les points forts de notre projet résident dans le design global du site, son dynamisme grâce à Vue.js et la qualité du code développé avec Django et Vue.js. Nous avons réussi à créer un design simple mais efficace qui offre une expérience visuelle agréable et réactive. L'utilisation de Vue.js a permis d'apporter du dynamisme dans les différentes pages, offrant une expérience utilisateur interactive. De plus, le code développé respecte les bonnes pratiques, garantissant ainsi sa qualité et sa maintenabilité. Nous sommes fiers d'avoir pu mettre en place un projet qui combine ces aspects pour offrir un site fonctionnel et esthétique.
 
-## Global 
+## Individuel
 
 ## Biermez Nicolas
 
@@ -163,6 +163,6 @@ Pour faciliter la gestion de ces améliorations, nous pourrions organiser les pr
 
 Dans l'ensemble, bien que nous n'ayons pas identifié de bugs majeurs, nous avons toujours des opportunités pour améliorer notre application en ajoutant de nouvelles fonctionnalités, en optimisant les performances, en améliorant l'interface utilisateur et en renforçant la sécurité. En organisant les problèmes de notre référentiel de code de manière claire, nous serons en mesure de suivre et de résoudre ces améliorations de manière efficace et collaborative.
 
-# Bilans individuels
+# Bilans Global
 
 _[Les bilans individuels sont à soumettre sur le devoir correspondant sur le Moodle du cours, ou bien via un formulaire à venir.]_
