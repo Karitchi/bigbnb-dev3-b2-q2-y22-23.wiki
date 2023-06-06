@@ -66,7 +66,17 @@ l'avancement du projet ce qui a conclu à certains jours où j'avais clairement 
 Il y a aussi quelques fois où on était un peu perdu, on avait l'impression d'être un peu trop libre et donc de
 plus vraiment savoir où aller (par exemple, sur les limites du projet).
 
-## Etudiant 3
+## Corentin Koninckx
+
+Dans le cadre de ce projet, j'ai été en charge de la conception et de l'implémentation de la fonctionnalité de modification des informations des hôtels. Cela a nécessité une étroite collaboration avec l'équipe backend pour établir une communication fluide entre le serveur et la base de données.
+
+J'ai développé les endpoints nécessaires pour permettre les opérations CRUD (Create, Read, Update, Delete) sur les données des hôtels. Les endpoints POST, PATCH et GET ont été particulièrement importants dans le processus de modification des informations.
+
+Le endpoint POST était responsable de la création de nouveaux enregistrements pour les hôtels, tandis que le endpoint PATCH était utilisé pour mettre à jour les informations existantes. J'ai veillé à ce que les données soient transmises de manière sécurisée et validée avant d'être enregistrées dans la base de données.
+
+Cette interaction entre le serveur et la base de données a été cruciale pour assurer la cohérence et la persistance des données des hôtels. J'ai veillé à ce que les modifications apportées par les utilisateurs soient correctement enregistrées et reflétées dans l'ensemble du système.
+
+En résumé, ma contribution au projet a été axée sur la mise en place d'une communication efficace entre le serveur et la base de données grâce à des endpoints appropriés. Cela a permis aux utilisateurs de modifier les informations des hôtels de manière sécurisée et cohérente, offrant ainsi une expérience fluide et fiable sur l'application de réservation de groupe.
 
 ## Etudiant 4
 
