@@ -2,6 +2,9 @@
 
 Si URL : 
 * Auteur, titre, date de publication, URL, date de consultation
+[sécu](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
+[endpoint](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
+[vuejs3](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
 
 Si document publié : 
 * Auteur, titre, date de publication, éditeur, collection, #page
