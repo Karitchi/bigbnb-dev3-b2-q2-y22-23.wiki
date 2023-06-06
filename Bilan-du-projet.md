@@ -10,6 +10,26 @@ De plus, nous avons mis en place un système de réduction de 5% pour les client
 
 Malgré le fait qu'il manque encore certaines fonctionnalités telles que la consultation de l'historique des réservations, nous sommes fiers de ce que nous avons accompli en tant qu'équipe. Ce projet scolaire nous a permis d'acquérir de précieuses compétences en développement web et de découvrir l'ampleur du processus de création d'un site web de qualité.
 
+Dans l'ensemble, nous avons réussi à mener à bien la plupart des phases du projet. Voici un aperçu de notre progression dans chaque tâche :
+
+1. Création des User Stories (US) : Nous avons consacré du temps à comprendre les besoins des entreprises et à définir les fonctionnalités nécessaires pour répondre à ces besoins. Nous avons créé des User Stories claires et détaillées, ce qui nous a permis de bien cerner les attentes du projet.
+
+2. Création du backend : Nous avons travaillé assidûment sur la mise en place du backend en utilisant Django. Nous avons conçu une architecture solide et efficace, en nous assurant que les fonctionnalités principales du site soient correctement implémentées. Bien que certaines fonctionnalités n'aient pas été finalisées, nous avons réussi à créer une base solide pour le fonctionnement du site.
+
+3. Création du frontend : Nous avons utilisé Vue.js 3 pour développer le frontend du site web. Nous avons conçu des interfaces attrayantes et réactives, en nous assurant d'offrir une expérience utilisateur fluide. Nous avons intégré les fonctionnalités disponibles du backend dans le frontend, ce qui nous a permis d'obtenir une interaction harmonieuse entre les deux parties.
+
+4. Création de l'API : Nous avons développé une API robuste pour permettre la communication entre le frontend et le backend. Nous avons défini des endpoints appropriés pour les différentes fonctionnalités et nous avons veillé à ce que les données soient transmises de manière sécurisée.
+
+5. Collaboration entre les membres du groupe : La collaboration a été un aspect clé de notre projet. Nous avons travaillé en étroite collaboration, en partageant nos idées et en résolvant les problèmes ensemble. Nous avons utilisé des outils de gestion de projet et de communication pour assurer une coordination efficace.
+
+6. Implémentation d'US personnelles: Nous avons tous réussis à mettre en place la totalité de notre us personnel.
+
+7. Testing : Nous avons réalisé des tests pour nous assurer du bon fonctionnement du site web.
+
+8. Déploiement : Malgré de nombreux efforts, nous ne somme pour l'instant pas arrivés à déployer notre site web sur un serveur de production. Le déploiement des serveurs django et vue est malheureusement assez complexe.
+
+Dans l'ensemble, bien que toutes les phases n'aient pas été parfaitement menées à bien, nous avons fait de notre mieux pour les réaliser avec succès dans le cadre de ce projet. Nous avons acquis une expérience précieuse dans toutes les étapes du développement d'un site web complet, et cela nous a permis de mieux comprendre les défis et les exigences du développement web.
+
 # Points forts du projet
 
 _[Eléments que vous souhaitez mettre en avant pour l'évaluation : réalisation particulièrement qualitative, dépassements, bonus originaux, ... ]_
