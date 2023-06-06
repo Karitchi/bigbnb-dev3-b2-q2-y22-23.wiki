@@ -43,7 +43,8 @@ _[Eléments que vous souhaitez mettre en avant pour l'évaluation : réalisation
 
 ## Global 
 
-## Etudiant 1
+## Biermez Nicolas
+Je suis satisfait du développement de ma page hôtel. Je trouve que le design est bien réalisé et que les différents éléments se complètent harmonieusement. L'objectif principal de la page, qui consiste à afficher les images, les détails et les commentaires des hôtels, ainsi qu'à permettre la réservation directe, est atteint. Je pense que cette page répond aux besoins de des clients de manière efficace et esthétique.
 
 ## Etudiant 2
 
