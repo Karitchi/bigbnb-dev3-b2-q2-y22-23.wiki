@@ -86,19 +86,24 @@ En mettant en pratique ces mesures, nous pourrons améliorer notre utilisation d
 
 [Tableau à adapter à votre projet sur base de vos timesheets]
 
-| Type de tâche | Etudiant 1 | Etudiant 2 | ...| 
+| Type de tâche | Biermez Nicolas | Etudiant 2 | ...| 
 |---------------|------------|------------|----|
-| Apprentissage |      25h   | 35 h       |    |
+| Apprentissage |      46h   | 35 h       |    |
 | Rédaction US  |      15h   | 10 h       |    |
-| Implem US     |      50h   | 20 h       |    |
+| Implem US     |      70h   | 20 h       |    |
 | Tâche techn.  |      3h    | 30 h       |    |
 | Wiki          |      10h   | 5h         |    |
 | ...           |      ...   | ...        |    |
-| **Total**     |   **125h** |**130h**    |    |
+| **Total**     |   **144h** |**130h**    |    |
 
 _[+ analyse réflexive : Avez-vous respecté le temps alloué?  Cela vous a t'il permis de réaliser l'entièreté du projet? Le travail a-t'il été équilibré entre vous?  ]_
 
+Biermez Nicolas:
+Il ne me semble pas que nous avions un temps alloué. Cela ne m'a pas permis de réalisé la totalité du projet et la charge de travaille était équilibrée.
+
 _[Et pour information : combien de US et de TT avez-vous implémentées ? Combien de commits avez-vous effectués ?]_
+Biermez Nicolas:
+Plusieurs us et beaucoup de tt
 
 # Bilan global de la réalisation
 
