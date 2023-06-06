@@ -165,4 +165,14 @@ Dans l'ensemble, bien que nous n'ayons pas identifié de bugs majeurs, nous avon
 
 # Bilans Global
 
-_[Les bilans individuels sont à soumettre sur le devoir correspondant sur le Moodle du cours, ou bien via un formulaire à venir.]_
+Le projet de création d'un site de réservation d'hôtels a été une expérience enrichissante et formatrice. Nous avons utilisé plusieurs frameworks tels que Vue.js, Bootstrap et Django, ainsi que la base de données MariaDB pour développer l'application.
+
+Malgré le temps limité, nous sommes globalement satisfaits des résultats obtenus. Bien que nous n'ayons pas pu implémenter toutes les fonctionnalités souhaitées, nous avons pu réaliser les principales fonctionnalités du site, notamment la réservation d'hôtels pour des événements de team building.
+
+La communication avec le client s'est déroulée de manière satisfaisante. Nous avons pu comprendre et répondre à ses besoins spécifiques, ce qui nous a permis de concevoir une interface utilisateur conviviale et adaptée à ses attentes.
+
+L'un des défis auxquels nous avons été confrontés était l'importation des images des hôtels à partir de la base de données. Cependant, avec persévérance et résolution de problèmes, nous avons réussi à surmonter cet obstacle et à intégrer les images de manière adéquate dans l'application.
+
+Nous avons trouvé l'utilisation des CDN (Content Delivery Networks) de Bootstrap très intéressante. Cela nous a permis de bénéficier de ressources externes optimisées pour les fonctionnalités et le style de notre site web, ce qui a contribué à améliorer la performance et l'apparence générale de l'application.
+
+En conclusion, ce projet nous a permis d'acquérir de nouvelles compétences et connaissances dans le développement web. Nous avons pu expérimenter les différentes phases de création d'un site web, de la conception à la mise en production, tout en travaillant en collaboration avec un client réel. Malgré les défis rencontrés, nous sommes fiers du résultat obtenu et des apprentissages réalisés tout au long du projet.
