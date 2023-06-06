@@ -2,6 +2,7 @@
 
 _[Etes-vous arrivés au bout du projet?  Chacune des phases a-t-elle été correctement menée à bien?  Le client est-il content?  Et vous? Que faudrait-il ajouter ? ]_
 
+## Etes-vous arrivés au bout du projet?
 C'était une expérience passionnante pour nous, car c'était la première fois que nous développons un site web de A à Z. Malgré les défis auxquels nous avons été confrontés en cours de route, nous avons réussi à créer une plateforme de réservation, spécialement conçue pour les entreprises.
 
 L'un des points forts de notre projet est la facilité avec laquelle les entreprises peuvent réserver plusieurs chambres en quelques clics. Nous avons consacré beaucoup de temps et d'efforts à concevoir une interface utilisateur intuitive et conviviale, ce qui permet aux utilisateurs de naviguer facilement sur notre site et de trouver rapidement ce dont ils ont besoin.
@@ -10,6 +11,7 @@ De plus, nous avons mis en place un système de réduction de 5% pour les client
 
 Malgré le fait qu'il manque encore certaines fonctionnalités telles que la consultation de l'historique des réservations, nous sommes fiers de ce que nous avons accompli en tant qu'équipe. Ce projet scolaire nous a permis d'acquérir de précieuses compétences en développement web et de découvrir l'ampleur du processus de création d'un site web de qualité.
 
+## Chacune des phases a-t-elle été correctement menée à bien?  
 Dans l'ensemble, nous avons réussi à mener à bien la plupart des phases du projet. Voici un aperçu de notre progression dans chaque tâche :
 
 1. Création des User Stories (US) : Nous avons consacré du temps à comprendre les besoins des entreprises et à définir les fonctionnalités nécessaires pour répondre à ces besoins. Nous avons créé des User Stories claires et détaillées, ce qui nous a permis de bien cerner les attentes du projet.
