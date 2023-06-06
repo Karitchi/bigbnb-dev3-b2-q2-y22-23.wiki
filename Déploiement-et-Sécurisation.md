@@ -75,7 +75,7 @@ En sécurisant ces éléments importants - le code, la DB et le serveur - nous g
 
 Classez ces menaces en fonction du risque.]
 
-Voici une analyse des menaces potentielles pour chaque élément (le code, la DB et le serveur) en termes de probabilité et d'impact d'attaque :
+Analyse des menaces potentielles pour chaque élément (le code, la DB et le serveur) en termes de probabilité et d'impact d'attaque :
 
 1. Le code :
 
