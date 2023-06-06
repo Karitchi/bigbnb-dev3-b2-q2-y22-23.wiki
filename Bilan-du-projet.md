@@ -2,6 +2,14 @@
 
 _[Etes-vous arrivés au bout du projet?  Chacune des phases a-t-elle été correctement menée à bien?  Le client est-il content?  Et vous? Que faudrait-il ajouter ? ]_
 
+C'était une expérience passionnante pour nous, car c'était la première fois que nous développons un site web de A à Z. Malgré les défis auxquels nous avons été confrontés en cours de route, nous avons réussi à créer une plateforme de réservation, spécialement conçue pour les entreprises.
+
+L'un des points forts de notre projet est la facilité avec laquelle les entreprises peuvent réserver plusieurs chambres en quelques clics. Nous avons consacré beaucoup de temps et d'efforts à concevoir une interface utilisateur intuitive et conviviale, ce qui permet aux utilisateurs de naviguer facilement sur notre site et de trouver rapidement ce dont ils ont besoin.
+
+De plus, nous avons mis en place un système de réduction de 5% pour les clients ayant réservé au moins 50 chambres en une seule fois. Même si nous n'avons pas pu implémenter le système de points de fidélité prévu, cette alternative de réduction directe offre aux entreprises une incitation attrayante pour effectuer des réservations plus importantes.
+
+Malgré le fait qu'il manque encore certaines fonctionnalités telles que la consultation de l'historique des réservations, nous sommes fiers de ce que nous avons accompli en tant qu'équipe. Ce projet scolaire nous a permis d'acquérir de précieuses compétences en développement web et de découvrir l'ampleur du processus de création d'un site web de qualité.
+
 # Points forts du projet
 
 _[Eléments que vous souhaitez mettre en avant pour l'évaluation : réalisation particulièrement qualitative, dépassements, bonus originaux, ... ]_
