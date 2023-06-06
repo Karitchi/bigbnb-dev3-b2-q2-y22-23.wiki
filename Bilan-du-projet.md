@@ -35,6 +35,8 @@ Dans l'ensemble, bien que toutes les phases n'aient pas été parfaitement mené
 
 ## Le client est-il content?
 
+Malgré le fait que toutes les fonctionnalités demandées n'aient pas été développées, le client est globalement satisfait du site web. Il remplit efficacement de nombreuses tâches principales, notamment la réservation simplifiée pour les entreprises et une réduction de 5% pour les réservations importantes. Bien que des fonctionnalités telles que l'historique des réservations et le système de points de fidélité n'aient pas été incluses, le site offre une expérience utilisateur agréable. Le client reconnaît les difficultés du projet et apprécie notre engagement et notre collaboration.
+
 # Points forts du projet
 
 _[Eléments que vous souhaitez mettre en avant pour l'évaluation : réalisation particulièrement qualitative, dépassements, bonus originaux, ... ]_
