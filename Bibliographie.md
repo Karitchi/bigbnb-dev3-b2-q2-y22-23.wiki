@@ -4,10 +4,10 @@ Si URL :
 * Auteur, titre, date de publication, URL, date de consultation
 
 ## vue
-* https://youtu.be/_WH6cbwZ5m8?t=23
-  * Jombo
-  * programming tutorial
-  * 20 nov. 2019
+* https://www.youtube.com/watch?v=dQw4w9WgXcQ
+  * Rick Astley
+  * Never Gonna Give You Up
+  * 25 oct. 2009
   * 06/06/23
 
 * https://vuejs.org/guide/introduction.html
@@ -40,12 +40,13 @@ Si URL :
 * https://www.w3schools.com/django/
   * 03/02/23
 
-## sécurisation
-* https://www.youtube.com/watch?v=dQw4w9WgXcQ
-  * Rick Astley
-  * Never Gonna Give You Up
-  * 25 oct. 2009
+* https://youtu.be/_WH6cbwZ5m8?t=23
+  * Jombo
+  * programming tutorial
+  * 20 nov. 2019
   * 06/06/23
+
+## sécurisation
 
 * https://github.com/imthenachoman/How-To-Secure-A-Linux-Server 
   * How To Secure A Linux Server 
