@@ -63,8 +63,22 @@ Malgré les obstacles et les contraintes auxquels nous avons été confrontés, 
 
 [Quelles conclusions tirez-vous de cette collaboration au niveau des interactions, des outils, du temps?  Que changeriez vous une prochaine fois pour améliorer ça? Proposez des pistes/mesures **concrètes**. ]
 ## Bilan de l'organisation du groupe
+Nous avons utilisé Discord comme principal moyen de communication. Cette plateforme nous a permis d'échanger rapidement des messages, de discuter en temps réel et de partager des fichiers. Cependant, nous reconnaissons que l'utilisation de Discord peut présenter certaines limites lorsqu'il s'agit de la gestion et de la documentation des discussions.
+
+Pour améliorer cela à l'avenir, nous pourrions envisager d'adopter une plateforme de collaboration dédiée, telle que Slack ou Microsoft Teams. Ces outils offrent des fonctionnalités spécifiques pour le travail d'équipe, la gestion de projets et la documentation des discussions. Ils nous permettraient d'avoir une organisation plus structurée, avec des canaux thématiques dédiés à différents sujets, des fonctionnalités de recherche avancée et des archives de discussions.
+
+Malgré quelques limitations liées à l'utilisation de Discord comme principal moyen de communication, notre organisation globale s'est bien déroulée. Nous avons pu échanger efficacement, partager des informations et prendre des décisions collaboratives. Tout en reconnaissant les améliorations possibles, nous sommes satisfaits de l'organisation de notre groupe dans l'ensemble. La communication régulière et la collaboration active ont contribué au succès de notre projet.
 
 ## Bilan de l'utilisation de Git
+Concernant l'utilisation de Git, nous avons été confrontés à sa complexité, notamment en ce qui concerne les conventions de nommage des branches et des messages de commit. Pour améliorer notre gestion du code, nous pourrions mettre en place les mesures suivantes :
+
+Définir des conventions claires : Établir des règles précises pour le nommage des branches et les messages de commit, afin de garantir une meilleure compréhension et une plus grande cohérence dans notre travail.
+
+Revue de code : Mettre en œuvre un processus de revue de code régulier, permettant de repérer rapidement les erreurs et les incohérences, tout en favorisant l'apprentissage mutuel et le partage des bonnes pratiques.
+
+Utilisation d'outils d'assistance : Explorer des outils qui simplifient l'application des conventions de Git, tels que des hooks préconfigurés ou des extensions adaptées à nos IDE, afin de faciliter notre travail et de renforcer la cohérence de notre code.
+
+En mettant en pratique ces mesures, nous pourrons améliorer notre utilisation de Git, minimiser les erreurs liées aux conventions de nommage et de commit, et ainsi optimiser notre collaboration et la qualité de notre code.
 
 ## Bilan de l'utilisation du gestionnaire de tâches
 
