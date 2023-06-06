@@ -78,7 +78,11 @@ Cette interaction entre le serveur et la base de données a été cruciale pour 
 
 En résumé, ma contribution au projet a été axée sur la mise en place d'une communication efficace entre le serveur et la base de données grâce à des endpoints appropriés. Cela a permis aux utilisateurs de modifier les informations des hôtels de manière sécurisée et cohérente, offrant ainsi une expérience fluide et fiable sur l'application de réservation de groupe.
 
-## Etudiant 4
+## Maxime Renguet
+Pour ma part le projet a été très intéressant, la notion d'API avait été introduite brièvement en fin d'année passée niveau frontend. Ici le fait de l'implémenter dans son entièreté : frontend et backend était assez stimulant. J'ai également beaucoup apprécié les coachings car cela permettait de recevoir des conseils précieux d’un professionnel du milieu et de pouvoir aiguiller notre travail dans une direction plutôt qu’une autre.
+Je sens que j'ai bien progressé durant le quadrimestre mais pas autant que je ne l'aurais espéré car d'une part d'autres projets mon pris énormément de temps et d'autres part le groupe étant de 4 personnes même si toutes les étapes sont maitrisées par tout le monde, ce n'est pas la même chose que de l'avoir fait soit même.
+Si je dois donner un point négatif au projet, c'est le niveau t'attente quant au projet fini. Car si le client à une idée claire de ce qu'il veut, cela n'est peut-être pas réalisable dans le temps et les compétences dont nous disposons à ce stade de notre formation. Il est peut-être intéressant de fixé en début de quadri avec le coach et en accord avec le client un objectif réaliste (ni trop ni trop peu). Même si les retours des coachings durant l'année étaient bons il est difficile de situer notre pourcentage de progression par rapport au projet fini.
+
 
 # Bilan de la Collaboration
 
