@@ -32,6 +32,11 @@ Si URL :
   * the net ninja  
   * 2 déc. 2020 
   * 25/04/23
+  
+* https://youtu.be/FXpIoQ_rT_c
+  * Vue course for beginners
+  * Faraday Academy
+  * 7 sept. 2021
 
 ## django
 * https://docs.djangoproject.com/en/4.2/intro/tutorial01/
@@ -45,6 +50,11 @@ Si URL :
   * programming tutorial
   * 20 nov. 2019
   * 06/06/23
+  
+* https://www.youtube.com/watch?v=t7DrJqcUviA
+  * Python Django Course for Beginners 
+  * Academind
+  * 9 juin 2021
 
 ## sécurisation
 
