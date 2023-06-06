@@ -85,7 +85,10 @@ en les expliquant :
 ## Etudiant 2 (KONINCKX Corentin)
 https://github.com/Karitchi/big_b_n_b/blob/dev/front/tests/e2e/specs/modification.spec.js
 
-## Etudiant 3
+## Etudiant 3 (Biermez Nicolas)
+https://github.com/Karitchi/big_b_n_b/blob/dev/front/tests/unit/informations.spec.js
+https://github.com/Karitchi/big_b_n_b/blob/dev/front/tests/unit/caroussel.spec.ts
+https://github.com/Karitchi/big_b_n_b/blob/dev/front/tests/unit/backButton.spec.ts
 
 ## Maxime Renguet
 Les test unitaires et d'intégrations ont été présenté en même temps que la vidéos de la US perso (cfr. vidéos US perso)
