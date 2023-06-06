@@ -53,7 +53,18 @@ La collaboration au sein du groupe a été excellente, avec une ambiance génér
 
 Malgré les obstacles et les contraintes auxquels nous avons été confrontés, nous avons réussi à créer un site web fonctionnel et esthétiquement plaisant. Je suis fier de notre travail collectif et de notre capacité à nous adapter et à trouver des solutions créatives aux problèmes rencontrés en cours de route.
 
-## Etudiant 2
+## Maes Simon
+Je suis assez satisfait du projet. J'ai pu découvrir des technologies/systèmes dont je me demandais toujours
+comment ils fonctionnaient (comme le système d'authentification par exemple). 
+
+C'était un projet assez gros, donc c'était aussi l'occasion de mettre en pratique tous nos cours liés de près
+ou de loin à la programmation. C'était une assez bonne chose, car d'habitude, on a surtout des exercices, mais
+jamais de la pratique de cette ampleur.
+
+Dans les points négatifs, je dirais que ce projet était très chronophage, beaucoup de nuits ont servi à
+l'avancement du projet ce qui a conclu à certains jours où j'avais clairement des gros manques de sommeil.
+Il y a aussi quelques fois où on était un peu perdu, on avait l'impression d'être un peu trop libre et donc de
+plus vraiment savoir où aller (par exemple, sur les limites du projet).
 
 ## Etudiant 3
 
