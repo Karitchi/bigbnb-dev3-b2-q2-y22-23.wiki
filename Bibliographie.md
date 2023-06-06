@@ -3,11 +3,6 @@
 Si URL : 
 * Auteur, titre, date de publication, URL, date de consultation
 
-
-
-
-
-
 ## vue
 * https://youtu.be/_WH6cbwZ5m8?t=23
   * Jombo
@@ -16,22 +11,27 @@ Si URL :
   * 06/06/23
 
 * https://vuejs.org/guide/introduction.html
+  * 05/02/23
 
 * https://dev.to/ericlecodeur/apprendre-vue-js-3-jour-1-concepts-de-base-2jfn
   * Eric le codeur 27 juil. 2021 
   * Apprendre Vue.js 3 - Jour 1 : concepts de base
+  * 06/02/23
 
 * https://www.w3schools.com/vue/ Vue Tutorial
+  * 06/02/23
 
 * https://www.reddit.com/r/vuejs/comments/vhon1p/im_really_struggling_with_vue_3/  
   * u/EmeraldCrusher 
   * 21/06/22 
   * I'm really struggling with Vue 3
+  * 25/04/23
 
 * https://www.youtube.com/watch?v=YrxBCBibVo0&list=PL4cUxeGkcC9hYYGbV60Vq3IXYNfDk8At1
   * Vue JS 3 Tutorial for Beginners #1 - Introduction 
   * the net ninja  
   * 2 déc. 2020 
+  * 25/04/23
 
 ## django
 * https://docs.djangoproject.com/en/4.2/intro/tutorial01/
