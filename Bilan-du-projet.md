@@ -102,6 +102,7 @@ Biermez Nicolas:
 Il ne me semble pas que nous avions un temps alloué. Cela ne m'a pas permis de réalisé la totalité du projet et la charge de travaille était équilibrée.
 
 _[Et pour information : combien de US et de TT avez-vous implémentées ? Combien de commits avez-vous effectués ?]_
+
 Biermez Nicolas:
 Plusieurs us et beaucoup de tt
 
