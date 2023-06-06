@@ -46,7 +46,12 @@ Les points forts de notre projet résident dans le design global du site, son dy
 ## Global 
 
 ## Biermez Nicolas
-Je suis satisfait du développement de ma page hôtel. Je trouve que le design est bien réalisé et que les différents éléments se complètent harmonieusement. L'objectif principal de la page, qui consiste à afficher les images, les détails et les commentaires des hôtels, ainsi qu'à permettre la réservation directe, est atteint. Je pense que cette page répond aux besoins de des clients de manière efficace et esthétique.
+
+Mon ressenti global sur le projet est extrêmement positif. Malgré le fait que certaines fonctionnalités n'aient pas été implémentées, je suis satisfait de ce que nous avons réalisé ensemble. Ce projet m'a permis d'acquérir de précieuses connaissances en Django, Vue.js, MariaDB, ainsi qu'en utilisation de Git et GitHub pour la gestion du code.
+
+La collaboration au sein du groupe a été excellente, avec une ambiance générale positive et productive. Nous avons su travailler en équipe, partager nos idées et résoudre les défis techniques rencontrés tout au long du développement du site web. Cette expérience a renforcé mes compétences en communication, en gestion de projet et en travail d'équipe, ce qui est inestimable pour ma croissance professionnelle.
+
+Malgré les obstacles et les contraintes auxquels nous avons été confrontés, nous avons réussi à créer un site web fonctionnel et esthétiquement plaisant. Je suis fier de notre travail collectif et de notre capacité à nous adapter et à trouver des solutions créatives aux problèmes rencontrés en cours de route.
 
 ## Etudiant 2
 
