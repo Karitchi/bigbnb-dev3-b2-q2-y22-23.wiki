@@ -112,14 +112,35 @@ Plusieurs us et beaucoup de tt
 
 _[Descriptions des fonctionnalités réalisées aux différentes étapes du projet (ex : MVP, sprint 1, ...), type "release notes"]_
 
+L'historique git contient toutes ces informations
+
 ## Historique de conception
 
 _[Explications de l'évolution éventuelle des choix de conception au cours du projet.  Par ex : Changement d'architecture, modification de certains choix technologiques, refactoring approfondi, ... ]_
+
+L'historique git contient toutes ces informations
 
 ## Bugs résiduels / dette technique
 
 _[Description des éventuels "éléments défecteux" identifiés, à corriger dans des versions ultérieures. Pointez éventuellement vers les "issues" de votre repo si ces dernières sont claires et bien organisées. A refaire, comment améliorer l'application ?]_
 
+Dans notre projet, nous avons eu la chance de ne pas identifier de bugs majeurs ou d'éléments défectueux nécessitant une correction dans des versions ultérieures. Cependant, nous sommes conscients qu'il existe toujours des opportunités d'amélioration pour rendre notre application encore meilleure.
+
+Pour améliorer l'application, voici quelques pistes à considérer :
+
+1. Amélioration des fonctionnalités existantes : Nous pourrions affiner certaines fonctionnalités existantes en les rendant plus intuitives, plus rapides ou plus conviviales pour les utilisateurs.
+
+2. Ajout de nouvelles fonctionnalités : Nous pourrions enrichir l'application en intégrant de nouvelles fonctionnalités qui répondent aux besoins des utilisateurs ou qui apportent une valeur ajoutée.
+
+3. Optimisation des performances : Nous pourrions optimiser les performances de l'application en identifiant et en corrigeant les éventuels goulots d'étranglement ou en utilisant des techniques de mise en cache appropriées.
+
+4. Amélioration de l'interface utilisateur : Nous pourrions peaufiner l'interface utilisateur en apportant des ajustements visuels, en améliorant la cohérence du design ou en ajoutant des éléments d'accessibilité pour une meilleure expérience utilisateur.
+
+5. Renforcement de la sécurité : Nous pourrions évaluer et renforcer la sécurité de l'application en mettant en place des mesures de protection supplémentaires, telles que l'authentification à deux facteurs ou le chiffrement des données sensibles.
+
+Pour faciliter la gestion de ces améliorations, nous pourrions organiser les problèmes (issues) de notre référentiel de code de manière claire et structurée. Cela nous permettrait de suivre les problèmes identifiés, de les hiérarchiser en fonction de leur impact et de collaborer efficacement pour les résoudre.
+
+Dans l'ensemble, bien que nous n'ayons pas identifié de bugs majeurs, nous avons toujours des opportunités pour améliorer notre application en ajoutant de nouvelles fonctionnalités, en optimisant les performances, en améliorant l'interface utilisateur et en renforçant la sécurité. En organisant les problèmes de notre référentiel de code de manière claire, nous serons en mesure de suivre et de résoudre ces améliorations de manière efficace et collaborative.
 
 # Bilans individuels
 
