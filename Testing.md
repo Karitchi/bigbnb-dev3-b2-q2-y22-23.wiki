@@ -75,13 +75,12 @@ https://github.com/Karitchi/big_b_n_b/tree/dev/front/tests/e2e
 ## Etudiant 1 (MAES Simon)
 Il est assez difficile de montrer les tests end-to-end, j'ai donc préféré présenter les tests via une vidéo
 en les expliquant :
-[Test E2E](https://ephec.sharepoint.com/:v:/r/sites/DEVIII-ProjetWeb2023-Etudiants-G12/Documents%20partages/G12%20-%20Hotels/vid%C3%A9os/D%C3%A9monstrations%20Test%20E2E%20-%20Simon%20MAES.mp4?csf=1&web=1&e=yqkhUV)
 
-_[Bilan personnel de la réalisation des tests, ce que l'étudiant a testé.]_
+[Vidéo Tests E2E](https://ephec.sharepoint.com/:v:/r/sites/DEVIII-ProjetWeb2023-Etudiants-G12/Documents%20partages/G12%20-%20Hotels/vid%C3%A9os/D%C3%A9monstrations%20Test%20E2E%20-%20Simon%20MAES.mp4?csf=1&web=1&e=yqkhUV)
 
-_[Lien vers le code de test produit par l'étudiant]_
+[Tests E2E](https://github.com/Karitchi/big_b_n_b/blob/main/front/tests/e2e/specs/MyHotels-MyBookings.spec.js)
 
-_[Nombre de tests réalisés, avec des Tableaux de valeurs input/output utilisés pour comprendre la philosophie des tests]_
+[Tests Unitaires](https://github.com/Karitchi/big_b_n_b/blob/main/back/user/tests.py)
 
 ## Etudiant 2 (KONINCKX Corentin)
 https://github.com/Karitchi/big_b_n_b/blob/dev/front/tests/e2e/specs/modification.spec.js
